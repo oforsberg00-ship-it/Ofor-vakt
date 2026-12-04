@@ -61,7 +61,7 @@ def skriv(fil, data):
     Path(fil).write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
-def hamta(url, timeout=60):
+def hamta(url, timeout=30):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (insynsvakt, privat bruk)",
                                                "Accept-Encoding": "identity"})
     with urllib.request.urlopen(req, timeout=timeout) as s:
@@ -223,7 +223,16 @@ def skicka(titel, text, lank, prio, demo):
 def kor(demo):
     sedda = set(las(SEDDA, []))
     forsta_gangen = not sedda and not demo
-    kop = hamta_fi(demo)
+    try:
+        kop = hamta_fi(demo)
+    except Exception as e:
+        logg(f"FI svarade inte ({e}), försöker igen om 10 sekunder")
+        time.sleep(10)
+        try:
+            kop = hamta_fi(demo)
+        except Exception as e2:
+            logg(f"FI svarar inte just nu ({e2}). Hoppar över insynskollen den här gången.")
+            return
     nya = [k for k in kop if k["id"] not in sedda]
     logg(f"{len(kop)} insynsköp de senaste {INST['dagar_bakat']} dagarna, {len(nya)} nya sedan förra körningen")
     yahoo = Yahoo(demo)
