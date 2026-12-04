@@ -20,5 +20,27 @@
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Studentbost%C3%A4der%20i%20Norden%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=Studentbost%C3%A4der%20i%20Norden%20AB%20%28publ%29",
   "senast_kollad": "2026-12-04"
+ },
+ {
+  "tid": "2026-12-04 13:50",
+  "bolag": "Gentoo Media Inc.",
+  "isin": "US36467X2062",
+  "ticker": "G2M.ST",
+  "belopp": 632554,
+  "snittkurs": 3.932,
+  "personer": 1,
+  "roller": [
+   "Verkställande direktör (VD)"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 937036816.4127588,
+  "publicerad": "2026-12-04 13:48",
+  "kopdatum": "2026-12-04",
+  "kurs_vid_notis": 4.21999979019165,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Gentoo%20Media%20Inc.",
+  "avanza": "https://www.avanza.se/sok.html?query=Gentoo%20Media%20Inc.",
+  "senast_kollad": "2026-12-04"
  }
 ]
