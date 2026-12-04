@@ -8,5 +8,10 @@
   "ticker": "SILEX.ST",
   "borsvarde_sek": 17353523782.0,
   "tid": 1796378685.1441197
+ },
+ "SE0014960373": {
+  "ticker": "SWEC-B.ST",
+  "borsvarde_sek": 52235415233.23859,
+  "tid": 1796380601.2581377
  }
 }
