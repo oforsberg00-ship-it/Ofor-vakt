@@ -58,5 +58,10 @@
   "ticker": "NETEL.ST",
   "borsvarde_sek": 628830808.9755094,
   "tid": 1796415047.3536203
+ },
+ "SE0020846392": {
+  "ticker": null,
+  "borsvarde_sek": null,
+  "tid": 1796420135.955249
  }
 }
