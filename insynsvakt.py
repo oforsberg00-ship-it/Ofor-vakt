@@ -27,6 +27,8 @@ DATA = MAPP / "data"
 SEDDA = DATA / "sedda.json"
 BOLAG = DATA / "bolag.json"
 LOGG = DATA / "notiser.json"
+KURSER = DATA / "kurser.json"
+TICKERS_URL = "https://oforsberg00-ship-it.github.io/Ofor-invest/tickers.json"
 
 INST = {
     "max_borsvarde_sek": 5e9,      # småbolag: högst 5 miljarder kr i börsvärde
@@ -291,6 +293,44 @@ def kor(demo):
     logg(f"Klart. {len(notiser)} notiser i loggen totalt.")
 
 
+def livekurser(demo):
+    """Senaste kurserna (Yahoo, ca 15 min fördröjning för Norden) för bolagen i portalen."""
+    if demo:
+        return
+    try:
+        tickers = json.loads(hamta(TICKERS_URL + f"?t={int(time.time())}", timeout=20).decode("utf-8"))
+    except Exception as e:
+        logg(f"Ingen tickerlista från portalen ännu: {e}")
+        return
+    tickers = sorted({t for t in tickers if t})[:150]
+    if not tickers:
+        return
+    import yfinance as yf
+    try:
+        df = yf.download(tickers, period="5d", interval="15m", group_by="ticker", progress=False,
+                         auto_adjust=True, threads=True)
+    except Exception as e:
+        logg(f"Kunde inte hämta livekurser: {e}")
+        return
+    ut = {}
+    for t in tickers:
+        try:
+            serie = (df[t]["Close"] if len(tickers) > 1 else df["Close"]).dropna()
+        except Exception:
+            continue
+        if serie.empty:
+            continue
+        dagar = sorted({str(i)[:10] for i in serie.index})
+        idag = [(i, float(v)) for i, v in serie.items() if str(i)[:10] == dagar[-1]]
+        igar = [float(v) for i, v in serie.items() if str(i)[:10] == dagar[-2]] if len(dagar) > 1 else []
+        sista = idag[-1][1]
+        ut[t] = {"kurs": float(f"{sista:.5g}"), "tid": idag[-1][0].strftime("%Y-%m-%d %H:%M"),
+                 "andring": round(sista / igar[-1] - 1, 5) if igar else None,
+                 "punkter": [[i.strftime("%Y-%m-%d %H:%M"), float(f"{v:.5g}")] for i, v in idag]}
+    skriv(KURSER, {"uppdaterad": datetime.now().strftime("%Y-%m-%d %H:%M"), "kurser": ut})
+    logg(f"Livekurser: {len(ut)} av {len(tickers)} bolag")
+
+
 DEMO_CSV = """Publiceringsdatum;Emittent;LEI-kod;Anmälningsskyldig;Person i ledande ställning;Befattning;Närstående;Korrigering;Beskrivning av korrigering;Är förstagångsrapportering;Är kopplad till aktieprogram;Karaktär;Instrumenttyp;Instrumentnamn;ISIN;Transaktionsdatum;Volym;Volymsenhet;Pris;Valuta;Handelsplats;Status
 2026-12-04 08:12:01;Nordisk Demoteknik AB;;Anna Andersson;Anna Andersson;Verkställande direktör (VD);;;;Ja;;Förvärv;Aktie;Nordisk Demoteknik AB;SE0000000001;2026-12-03 00:00:00;40000;Antal;24,50;SEK;NASDAQ STOCKHOLM AB;Aktuell
 2026-12-04 08:15:11;Nordisk Demoteknik AB;;Bo Berg;Bo Berg;Ekonomi/finanschef/finansdirektör;;;;Ja;;Förvärv;Aktie;Nordisk Demoteknik AB;SE0000000001;2026-12-03 00:00:00;8000;Antal;24,80;SEK;NASDAQ STOCKHOLM AB;Aktuell
@@ -302,4 +342,6 @@ DEMO_CSV = """Publiceringsdatum;Emittent;LEI-kod;Anmälningsskyldig;Person i led
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description="Insynsvakt")
     ap.add_argument("--demo", action="store_true")
-    kor(ap.parse_args().demo)
+    a = ap.parse_args()
+    kor(a.demo)
+    livekurser(a.demo)
