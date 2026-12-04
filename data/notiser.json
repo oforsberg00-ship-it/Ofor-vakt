@@ -1,1 +1,24 @@
-[]
+[
+ {
+  "tid": "2026-12-04 11:04",
+  "bolag": "Studentbostäder i Norden AB (publ)",
+  "isin": "SE0015657697",
+  "ticker": "STUDBO.ST",
+  "belopp": 290755,
+  "snittkurs": 1.1607,
+  "personer": 1,
+  "roller": [
+   "Styrelseledamot"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": 818687176.7485989,
+  "publicerad": "2026-12-04 09:18",
+  "kopdatum": "2026-12-01",
+  "kurs_vid_notis": 1.1799999475479126,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Studentbost%C3%A4der%20i%20Norden%20AB%20%28publ%29",
+  "avanza": "https://www.avanza.se/sok.html?query=Studentbost%C3%A4der%20i%20Norden%20AB%20%28publ%29",
+  "senast_kollad": "2026-12-04"
+ }
+]
