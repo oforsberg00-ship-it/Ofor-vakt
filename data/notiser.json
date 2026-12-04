@@ -108,5 +108,26 @@
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Balco%20Group%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=Balco%20Group%20AB",
   "senast_kollad": "2026-12-04"
+ },
+ {
+  "tid": "2026-12-04 17:45",
+  "bolag": "Arbona AB",
+  "isin": "SE0003210590",
+  "ticker": null,
+  "belopp": 1136669,
+  "snittkurs": 3.6688,
+  "personer": 1,
+  "roller": [
+   "Styrelseordförande"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": null,
+  "publicerad": "2026-12-04 17:45",
+  "kopdatum": "2026-12-04",
+  "kurs_vid_notis": null,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Arbona%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Arbona%20AB"
  }
 ]

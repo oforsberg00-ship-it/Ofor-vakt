@@ -43,5 +43,10 @@
   "ticker": "BALCO.ST",
   "borsvarde_sek": 306187922.7910309,
   "tid": 1796396503.0536005
+ },
+ "SE0003210590": {
+  "ticker": null,
+  "borsvarde_sek": null,
+  "tid": 1796402758.3614295
  }
 }
