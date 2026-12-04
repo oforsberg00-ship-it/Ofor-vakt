@@ -42,5 +42,71 @@
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Gentoo%20Media%20Inc.",
   "avanza": "https://www.avanza.se/sok.html?query=Gentoo%20Media%20Inc.",
   "senast_kollad": "2026-12-04"
+ },
+ {
+  "tid": "2026-12-04 16:01",
+  "bolag": "VIMAB Group AB (publ)",
+  "isin": "SE0007439633",
+  "ticker": "VIMAB.ST",
+  "belopp": 262500,
+  "snittkurs": 1.05,
+  "personer": 1,
+  "roller": [
+   "Verkställande direktör (VD)"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 49464449.065654755,
+  "publicerad": "2026-12-04 15:46",
+  "kopdatum": "2026-12-04",
+  "kurs_vid_notis": 1.0399999618530273,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=VIMAB%20Group%20AB%20%28publ%29",
+  "avanza": "https://www.avanza.se/sok.html?query=VIMAB%20Group%20AB%20%28publ%29",
+  "senast_kollad": "2026-12-04"
+ },
+ {
+  "tid": "2026-12-04 16:01",
+  "bolag": "Dormy Corporation AB (publ)",
+  "isin": "SE0030285227",
+  "ticker": "DORMY.ST",
+  "belopp": 98960,
+  "snittkurs": 70.6857,
+  "personer": 1,
+  "roller": [
+   "Styrelseledamot"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": 1066499977.1118164,
+  "publicerad": "2026-12-04 15:30",
+  "kopdatum": "2026-12-04",
+  "kurs_vid_notis": 71.0999984741211,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Dormy%20Corporation%20AB%20%28publ%29",
+  "avanza": "https://www.avanza.se/sok.html?query=Dormy%20Corporation%20AB%20%28publ%29",
+  "senast_kollad": "2026-12-04"
+ },
+ {
+  "tid": "2026-12-04 16:01",
+  "bolag": "Balco Group AB",
+  "isin": "SE0010323998",
+  "ticker": "BALCO.ST",
+  "belopp": 134200,
+  "snittkurs": 13.42,
+  "personer": 1,
+  "roller": [
+   "Styrelseledamot"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": 306187922.7910309,
+  "publicerad": "2026-12-04 14:07",
+  "kopdatum": "2026-12-04",
+  "kurs_vid_notis": 13.300000190734863,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Balco%20Group%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Balco%20Group%20AB",
+  "senast_kollad": "2026-12-04"
  }
 ]
