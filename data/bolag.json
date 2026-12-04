@@ -48,5 +48,10 @@
   "ticker": null,
   "borsvarde_sek": null,
   "tid": 1796402758.3614295
+ },
+ "SE0008991624": {
+  "ticker": "GPX.ST",
+  "borsvarde_sek": 39283635.61600971,
+  "tid": 1796408735.7903402
  }
 }

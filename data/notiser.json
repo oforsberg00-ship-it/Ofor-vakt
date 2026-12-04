@@ -129,5 +129,27 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Arbona%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=Arbona%20AB"
+ },
+ {
+  "tid": "2026-12-04 19:25",
+  "bolag": "GASPOROX AB (PUBL)",
+  "isin": "SE0008991624",
+  "ticker": "GPX.ST",
+  "belopp": 149985,
+  "snittkurs": 4.1534,
+  "personer": 1,
+  "roller": [
+   "Verkställande direktör (VD)"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 39283635.61600971,
+  "publicerad": "2026-12-04 19:24",
+  "kopdatum": "2026-12-03",
+  "kurs_vid_notis": 4.199999809265137,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=GASPOROX%20AB%20%28PUBL%29",
+  "avanza": "https://www.avanza.se/sok.html?query=GASPOROX%20AB%20%28PUBL%29",
+  "senast_kollad": "2026-12-04"
  }
 ]
