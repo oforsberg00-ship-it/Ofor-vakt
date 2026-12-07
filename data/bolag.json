@@ -103,5 +103,10 @@
   "ticker": "SVEVIK.ST",
   "borsvarde_sek": 610581114.0,
   "tid": 1796660173.7356844
+ },
+ "SE0000885501": {
+  "ticker": null,
+  "borsvarde_sek": null,
+  "tid": 1796663464.3369045
  }
 }
