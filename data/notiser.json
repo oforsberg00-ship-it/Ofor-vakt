@@ -259,5 +259,26 @@
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Volati%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=Volati%20AB",
   "senast_kollad": "2026-12-07"
+ },
+ {
+  "tid": "2026-12-07 10:36",
+  "bolag": "Amido AB (publ)",
+  "isin": "SE0013042108",
+  "ticker": null,
+  "belopp": 204300,
+  "snittkurs": 4.086,
+  "personer": 1,
+  "roller": [
+   "Styrelseledamot"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": null,
+  "publicerad": "2026-12-07 10:32",
+  "kopdatum": "2026-12-04",
+  "kurs_vid_notis": null,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Amido%20AB%20%28publ%29",
+  "avanza": "https://www.avanza.se/sok.html?query=Amido%20AB%20%28publ%29"
  }
 ]
