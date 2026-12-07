@@ -498,5 +498,27 @@
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Brinova%20Fastigheter%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=Brinova%20Fastigheter%20AB%20%28publ%29",
   "senast_kollad": "2026-12-07"
+ },
+ {
+  "tid": "2026-12-07 20:35",
+  "bolag": "Gentoo Media Inc",
+  "isin": "US36467X2062",
+  "ticker": "G2M.ST",
+  "belopp": 1185693,
+  "snittkurs": 4.2923,
+  "personer": 1,
+  "roller": [
+   "Verkställande direktör (VD)"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 937036816.4127588,
+  "publicerad": "2026-12-07 20:28",
+  "kopdatum": "2026-12-07",
+  "kurs_vid_notis": 4.514999866485596,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Gentoo%20Media%20Inc",
+  "avanza": "https://www.avanza.se/sok.html?query=Gentoo%20Media%20Inc",
+  "senast_kollad": "2026-12-07"
  }
 ]
