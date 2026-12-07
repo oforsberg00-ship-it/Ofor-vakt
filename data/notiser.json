@@ -411,5 +411,27 @@
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Nordisk%20Bergteknik%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=Nordisk%20Bergteknik%20AB%20%28publ%29",
   "senast_kollad": "2026-12-07"
+ },
+ {
+  "tid": "2026-12-07 17:16",
+  "bolag": "Svevik Industri AB",
+  "isin": "SE0029300953",
+  "ticker": "SVEVIK.ST",
+  "belopp": 111083,
+  "snittkurs": 49.0,
+  "personer": 1,
+  "roller": [
+   "Styrelseordförande"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 610581114.0,
+  "publicerad": "2026-12-07 17:10",
+  "kopdatum": "2026-12-07",
+  "kurs_vid_notis": 49.5,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Svevik%20Industri%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Svevik%20Industri%20AB",
+  "senast_kollad": "2026-12-07"
  }
 ]

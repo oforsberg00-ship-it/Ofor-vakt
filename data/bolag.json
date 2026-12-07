@@ -98,5 +98,10 @@
   "ticker": "NORB-B.ST",
   "borsvarde_sek": 428139246.2517257,
   "tid": 1796649658.143668
+ },
+ "SE0029300953": {
+  "ticker": "SVEVIK.ST",
+  "borsvarde_sek": 610581114.0,
+  "tid": 1796660173.7356844
  }
 }
