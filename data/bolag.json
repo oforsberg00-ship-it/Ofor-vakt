@@ -73,5 +73,15 @@
   "ticker": null,
   "borsvarde_sek": null,
   "tid": 1796636191.215379
+ },
+ "SE0005497732": {
+  "ticker": "EQL.ST",
+  "borsvarde_sek": 747099110.4706955,
+  "tid": 1796646676.6427653
+ },
+ "SE0011643980": {
+  "ticker": null,
+  "borsvarde_sek": null,
+  "tid": 1796646676.996782
  }
 }
