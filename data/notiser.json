@@ -454,5 +454,49 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Avanza%20Bank%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=Avanza%20Bank%20AB"
+ },
+ {
+  "tid": "2026-12-07 20:10",
+  "bolag": "Careium AB (publ)",
+  "isin": "SE0017131824",
+  "ticker": "CARE.ST",
+  "belopp": 206500,
+  "snittkurs": 29.5,
+  "personer": 1,
+  "roller": [
+   "Verkställande direktör (VD)"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 710325467.3594284,
+  "publicerad": "2026-12-07 20:09",
+  "kopdatum": "2026-12-07",
+  "kurs_vid_notis": 29.200000762939453,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Careium%20AB%20%28publ%29",
+  "avanza": "https://www.avanza.se/sok.html?query=Careium%20AB%20%28publ%29",
+  "senast_kollad": "2026-12-07"
+ },
+ {
+  "tid": "2026-12-07 20:10",
+  "bolag": "Brinova Fastigheter AB (publ)",
+  "isin": "SE0008347652",
+  "ticker": "BRIN-B.ST",
+  "belopp": 1665000,
+  "snittkurs": 11.1,
+  "personer": 1,
+  "roller": [
+   "Styrelseledamot"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": 2498333814.8876667,
+  "publicerad": "2026-12-07 20:07",
+  "kopdatum": "2026-12-04",
+  "kurs_vid_notis": 10.850000381469727,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Brinova%20Fastigheter%20AB%20%28publ%29",
+  "avanza": "https://www.avanza.se/sok.html?query=Brinova%20Fastigheter%20AB%20%28publ%29",
+  "senast_kollad": "2026-12-07"
  }
 ]

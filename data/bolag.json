@@ -108,5 +108,15 @@
   "ticker": null,
   "borsvarde_sek": null,
   "tid": 1796663464.3369045
+ },
+ "SE0017131824": {
+  "ticker": "CARE.ST",
+  "borsvarde_sek": 710325467.3594284,
+  "tid": 1796670647.9862545
+ },
+ "SE0008347652": {
+  "ticker": "BRIN-B.ST",
+  "borsvarde_sek": 2498333814.8876667,
+  "tid": 1796670648.6174755
  }
 }
