@@ -237,5 +237,27 @@
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Volati%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=Volati%20AB",
   "senast_kollad": "2026-12-07"
+ },
+ {
+  "tid": "2026-12-07 09:41",
+  "bolag": "Volati AB",
+  "isin": "SE0009143662",
+  "ticker": "VOLO.ST",
+  "belopp": 961022,
+  "snittkurs": 23.6059,
+  "personer": 1,
+  "roller": [
+   "Styrelseledamot"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": 2247980809.8671093,
+  "publicerad": "2026-12-07 09:35",
+  "kopdatum": "2026-12-04",
+  "kurs_vid_notis": 24.200000762939453,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Volati%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Volati%20AB",
+  "senast_kollad": "2026-12-07"
  }
 ]
