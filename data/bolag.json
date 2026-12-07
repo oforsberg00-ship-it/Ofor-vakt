@@ -63,5 +63,10 @@
   "ticker": null,
   "borsvarde_sek": null,
   "tid": 1796420135.955249
+ },
+ "SE0009143662": {
+  "ticker": "VOLO.ST",
+  "borsvarde_sek": 2247980809.8671093,
+  "tid": 1796632327.5290618
  }
 }

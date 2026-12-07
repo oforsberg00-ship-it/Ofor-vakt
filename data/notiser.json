@@ -215,5 +215,27 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Nodebis%20Applications%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=Nodebis%20Applications%20AB%20%28publ%29"
+ },
+ {
+  "tid": "2026-12-07 09:32",
+  "bolag": "Volati AB",
+  "isin": "SE0009143662",
+  "ticker": "VOLO.ST",
+  "belopp": 6541562,
+  "snittkurs": 23.7875,
+  "personer": 1,
+  "roller": [
+   "Styrelseledamot"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": 2247980809.8671093,
+  "publicerad": "2026-12-07 09:25",
+  "kopdatum": "2026-12-04",
+  "kurs_vid_notis": 24.350000381469727,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Volati%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Volati%20AB",
+  "senast_kollad": "2026-12-07"
  }
 ]
