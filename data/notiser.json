@@ -389,5 +389,27 @@
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Nordisk%20Bergteknik%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=Nordisk%20Bergteknik%20AB%20%28publ%29",
   "senast_kollad": "2026-12-07"
+ },
+ {
+  "tid": "2026-12-07 15:21",
+  "bolag": "Nordisk Bergteknik AB (publ)",
+  "isin": "SE0015812128",
+  "ticker": "NORB-B.ST",
+  "belopp": 75800,
+  "snittkurs": 7.58,
+  "personer": 1,
+  "roller": [
+   "Styrelseledamot"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": 428139246.2517257,
+  "publicerad": "2026-12-07 15:01",
+  "kopdatum": "2026-12-04",
+  "kurs_vid_notis": 7.480000019073486,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Nordisk%20Bergteknik%20AB%20%28publ%29",
+  "avanza": "https://www.avanza.se/sok.html?query=Nordisk%20Bergteknik%20AB%20%28publ%29",
+  "senast_kollad": "2026-12-07"
  }
 ]
