@@ -280,5 +280,27 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Amido%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=Amido%20AB%20%28publ%29"
+ },
+ {
+  "tid": "2026-12-07 11:50",
+  "bolag": "Gentoo Media Inc.",
+  "isin": "US36467X2062",
+  "ticker": "G2M.ST",
+  "belopp": 135023,
+  "snittkurs": 4.7377,
+  "personer": 1,
+  "roller": [
+   "Styrelseledamot"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": 937036816.4127588,
+  "publicerad": "2026-12-07 11:44",
+  "kopdatum": "2026-12-04",
+  "kurs_vid_notis": 4.489999771118164,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Gentoo%20Media%20Inc.",
+  "avanza": "https://www.avanza.se/sok.html?query=Gentoo%20Media%20Inc.",
+  "senast_kollad": "2026-12-07"
  }
 ]
