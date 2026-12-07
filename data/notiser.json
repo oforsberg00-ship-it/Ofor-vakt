@@ -520,5 +520,26 @@
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Gentoo%20Media%20Inc",
   "avanza": "https://www.avanza.se/sok.html?query=Gentoo%20Media%20Inc",
   "senast_kollad": "2026-12-07"
+ },
+ {
+  "tid": "2026-12-07 21:45",
+  "bolag": "Latvian Forest Company AB",
+  "isin": "SE0003883008",
+  "ticker": null,
+  "belopp": 127680,
+  "snittkurs": 7.98,
+  "personer": 1,
+  "roller": [
+   "Styrelseledamot"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": null,
+  "publicerad": "2026-12-07 21:43",
+  "kopdatum": "2026-12-07",
+  "kurs_vid_notis": null,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Latvian%20Forest%20Company%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Latvian%20Forest%20Company%20AB"
  }
 ]

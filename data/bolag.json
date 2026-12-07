@@ -118,5 +118,10 @@
   "ticker": "BRIN-B.ST",
   "borsvarde_sek": 2498333814.8876667,
   "tid": 1796670648.6174755
+ },
+ "SE0003883008": {
+  "ticker": null,
+  "borsvarde_sek": null,
+  "tid": 1796676347.7169547
  }
 }
