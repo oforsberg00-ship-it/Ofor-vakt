@@ -345,5 +345,27 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Sustainable%20Energy%20Solutions%20Sweden%20Holding%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=Sustainable%20Energy%20Solutions%20Sweden%20Holding%20AB"
+ },
+ {
+  "tid": "2026-12-07 13:50",
+  "bolag": "Profoto Holding AB (publ)",
+  "isin": "SE0015962147",
+  "ticker": "PRFO.ST",
+  "belopp": 6275000,
+  "snittkurs": 5.0,
+  "personer": 1,
+  "roller": [
+   "Styrelseledamot"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": 227999992.37060547,
+  "publicerad": "2026-12-07 13:36",
+  "kopdatum": "2026-12-04",
+  "kurs_vid_notis": 5.699999809265137,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Profoto%20Holding%20AB%20%28publ%29",
+  "avanza": "https://www.avanza.se/sok.html?query=Profoto%20Holding%20AB%20%28publ%29",
+  "senast_kollad": "2026-12-07"
  }
 ]

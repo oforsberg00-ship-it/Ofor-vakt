@@ -83,5 +83,15 @@
   "ticker": null,
   "borsvarde_sek": null,
   "tid": 1796646676.996782
+ },
+ "SE0000584948": {
+  "ticker": "CLAS-B.ST",
+  "borsvarde_sek": 34598785491.0,
+  "tid": 1796647857.9472306
+ },
+ "SE0015962147": {
+  "ticker": "PRFO.ST",
+  "borsvarde_sek": 227999992.37060547,
+  "tid": 1796647858.1691935
  }
 }
