@@ -650,5 +650,26 @@
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=IDL%20Diagnostics%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=IDL%20Diagnostics%20AB",
   "senast_kollad": "2026-12-08"
+ },
+ {
+  "tid": "2026-12-08 21:05",
+  "bolag": "Nodebis Applications AB (publ)",
+  "isin": "SE0020846392",
+  "ticker": null,
+  "belopp": 174510,
+  "snittkurs": 24.93,
+  "personer": 1,
+  "roller": [
+   "Styrelseordförande"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": null,
+  "publicerad": "2026-12-08 21:04",
+  "kopdatum": "2026-12-08",
+  "kurs_vid_notis": null,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Nodebis%20Applications%20AB%20%28publ%29",
+  "avanza": "https://www.avanza.se/sok.html?query=Nodebis%20Applications%20AB%20%28publ%29"
  }
 ]
