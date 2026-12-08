@@ -628,5 +628,27 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Synexo%20Group",
   "avanza": "https://www.avanza.se/sok.html?query=Synexo%20Group"
+ },
+ {
+  "tid": "2026-12-08 18:25",
+  "bolag": "IDL Diagnostics AB",
+  "isin": "SE0003883990",
+  "ticker": "IDLDX.ST",
+  "belopp": 80700,
+  "snittkurs": 0.269,
+  "personer": 1,
+  "roller": [
+   "Verkställande direktör (VD)"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 60124239.9285931,
+  "publicerad": "2026-12-08 18:20",
+  "kopdatum": "2026-12-08",
+  "kurs_vid_notis": 0.26100000739097595,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=IDL%20Diagnostics%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=IDL%20Diagnostics%20AB",
+  "senast_kollad": "2026-12-08"
  }
 ]
