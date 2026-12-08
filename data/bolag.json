@@ -128,5 +128,10 @@
   "ticker": "RUG.ST",
   "borsvarde_sek": 1800387468.6774445,
   "tid": 1796719556.3864496
+ },
+ "SE0000619371": {
+  "ticker": null,
+  "borsvarde_sek": null,
+  "tid": 1796745694.3821368
  }
 }

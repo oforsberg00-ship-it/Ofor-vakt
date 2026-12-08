@@ -607,5 +607,26 @@
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Gentoo%20Media%20Inc.",
   "avanza": "https://www.avanza.se/sok.html?query=Gentoo%20Media%20Inc.",
   "senast_kollad": "2026-12-08"
+ },
+ {
+  "tid": "2026-12-08 17:01",
+  "bolag": "Synexo Group",
+  "isin": "SE0000619371",
+  "ticker": null,
+  "belopp": 132440,
+  "snittkurs": 0.1293,
+  "personer": 1,
+  "roller": [
+   "Ekonomichef/finanschef/finansdirektör"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": null,
+  "publicerad": "2026-12-08 16:57",
+  "kopdatum": "2026-12-01",
+  "kurs_vid_notis": null,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Synexo%20Group",
+  "avanza": "https://www.avanza.se/sok.html?query=Synexo%20Group"
  }
 ]
