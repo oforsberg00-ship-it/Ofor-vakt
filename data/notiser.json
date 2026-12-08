@@ -563,5 +563,27 @@
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Studentbost%C3%A4der%20i%20Norden%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=Studentbost%C3%A4der%20i%20Norden%20AB%20%28publ%29",
   "senast_kollad": "2026-12-08"
+ },
+ {
+  "tid": "2026-12-08 09:45",
+  "bolag": "RugVista Group AB (publ)",
+  "isin": "SE0015659834",
+  "ticker": "RUG.ST",
+  "belopp": 5100000,
+  "snittkurs": 85.0,
+  "personer": 1,
+  "roller": [
+   "Styrelseordförande"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 1800387468.6774445,
+  "publicerad": "2026-12-08 09:41",
+  "kopdatum": "2026-12-08",
+  "kurs_vid_notis": 86.5999984741211,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=RugVista%20Group%20AB%20%28publ%29",
+  "avanza": "https://www.avanza.se/sok.html?query=RugVista%20Group%20AB%20%28publ%29",
+  "senast_kollad": "2026-12-08"
  }
 ]
