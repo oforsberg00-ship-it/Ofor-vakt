@@ -138,5 +138,10 @@
   "ticker": "IDLDX.ST",
   "borsvarde_sek": 60124239.9285931,
   "tid": 1796750740.8662825
+ },
+ "SE0002834507": {
+  "ticker": null,
+  "borsvarde_sek": null,
+  "tid": 1796803857.31197
  }
 }
