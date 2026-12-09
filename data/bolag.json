@@ -143,5 +143,10 @@
   "ticker": null,
   "borsvarde_sek": null,
   "tid": 1796803857.31197
+ },
+ "SE0001161654": {
+  "ticker": "NOTE.ST",
+  "borsvarde_sek": 4185224934.246826,
+  "tid": 1796813754.3483758
  }
 }
