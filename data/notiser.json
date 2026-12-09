@@ -800,5 +800,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Sensys%20Gatso%20Group%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=Sensys%20Gatso%20Group%20AB"
+ },
+ {
+  "tid": "2026-12-09 23:20",
+  "bolag": "Corem Property Group AB",
+  "isin": "SE0010714287",
+  "ticker": "CORE-B.ST",
+  "belopp": 237750,
+  "snittkurs": 2.3775,
+  "personer": 1,
+  "roller": [
+   "Verkställande direktör (VD)"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 2837765732.8116612,
+  "publicerad": "2026-12-09 23:20",
+  "kopdatum": "2026-12-07",
+  "kurs_vid_notis": 2.492000102996826,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Corem%20Property%20Group%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Corem%20Property%20Group%20AB"
  }
 ]
