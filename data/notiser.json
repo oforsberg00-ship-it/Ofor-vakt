@@ -692,5 +692,27 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Nodebis%20Applications%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=Nodebis%20Applications%20AB%20%28publ%29"
+ },
+ {
+  "tid": "2026-12-09 08:25",
+  "bolag": "Gentoo Media Inc.",
+  "isin": "US36467X2062",
+  "ticker": "G2M.ST",
+  "belopp": 119141,
+  "snittkurs": 4.8629,
+  "personer": 1,
+  "roller": [
+   "Styrelseledamot"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": 937036816.4127588,
+  "publicerad": "2026-12-09 08:22",
+  "kopdatum": "2026-12-08",
+  "kurs_vid_notis": 4.74,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Gentoo%20Media%20Inc.",
+  "avanza": "https://www.avanza.se/sok.html?query=Gentoo%20Media%20Inc.",
+  "senast_kollad": "2026-12-09"
  }
 ]
