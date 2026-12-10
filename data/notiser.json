@@ -938,5 +938,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Amido%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=Amido%20AB%20%28publ%29"
+ },
+ {
+  "tid": "2026-12-10 17:15",
+  "bolag": "Clavister AB",
+  "isin": "SE0005308558",
+  "ticker": "CLAV.ST",
+  "belopp": 1062711,
+  "snittkurs": 6.4676,
+  "personer": 1,
+  "roller": [
+   "Verkställande direktör (VD)"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 2440272162.1895843,
+  "publicerad": "2026-12-10 17:11",
+  "kopdatum": "2026-12-10",
+  "kurs_vid_notis": 6.570000171661377,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Clavister%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Clavister%20AB"
  }
 ]
