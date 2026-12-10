@@ -875,5 +875,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Svedbergs%20Group%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=Svedbergs%20Group%20AB"
+ },
+ {
+  "tid": "2026-12-10 11:01",
+  "bolag": "Absolent Air Care Group AB",
+  "isin": "SE0006256558",
+  "ticker": "ABSO.ST",
+  "belopp": 271500,
+  "snittkurs": 181.0,
+  "personer": 1,
+  "roller": [
+   "Annan medlem i bolagets administrations-, lednings- eller kontrollorgan"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": 2049095208.0,
+  "publicerad": "2026-12-10 10:58",
+  "kopdatum": "2026-12-10",
+  "kurs_vid_notis": 181.0,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Absolent%20Air%20Care%20Group%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Absolent%20Air%20Care%20Group%20AB"
  }
 ]
