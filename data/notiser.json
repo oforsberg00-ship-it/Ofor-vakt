@@ -854,5 +854,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Corem%20Property%20Group%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=Corem%20Property%20Group%20AB"
+ },
+ {
+  "tid": "2026-12-10 09:02",
+  "bolag": "Svedbergs Group AB",
+  "isin": "SE0000407991",
+  "ticker": "SVED-B.ST",
+  "belopp": 1314194,
+  "snittkurs": 59.5574,
+  "personer": 1,
+  "roller": [
+   "Styrelseordförande"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 3188757398.717243,
+  "publicerad": "2026-12-10 08:53",
+  "kopdatum": "2026-12-09",
+  "kurs_vid_notis": 59.79999923706055,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Svedbergs%20Group%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Svedbergs%20Group%20AB"
  }
 ]
