@@ -1013,5 +1013,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Micropos%20Medical%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=Micropos%20Medical%20AB%20%28publ%29"
+ },
+ {
+  "tid": "2026-12-11 09:50",
+  "bolag": "Precio Fishbone AB",
+  "isin": "SE0000141137",
+  "ticker": "PRCO-B.ST",
+  "belopp": 50723,
+  "snittkurs": 15.831,
+  "personer": 1,
+  "roller": [
+   "Styrelseledamot"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": 151399413.0,
+  "publicerad": "2026-12-11 09:48",
+  "kopdatum": "2026-12-10",
+  "kurs_vid_notis": 16.5,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Precio%20Fishbone%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Precio%20Fishbone%20AB"
  }
 ]
