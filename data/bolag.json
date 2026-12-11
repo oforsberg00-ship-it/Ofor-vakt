@@ -233,5 +233,10 @@
   "ticker": "ACUVI.ST",
   "borsvarde_sek": 181785577.48800945,
   "tid": 1796997405.2990258
+ },
+ "SE0001994658": {
+  "ticker": "NFGAB.ST",
+  "borsvarde_sek": 64234576.0,
+  "tid": 1797006339.5276635
  }
 }

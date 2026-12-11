@@ -1223,5 +1223,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Gentoo%20Media%20Inc",
   "avanza": "https://www.avanza.se/sok.html?query=Gentoo%20Media%20Inc"
+ },
+ {
+  "tid": "2026-12-11 17:25",
+  "bolag": "Nordic Flanges Group AB (publ)",
+  "isin": "SE0001994658",
+  "ticker": "NFGAB.ST",
+  "belopp": 103010,
+  "snittkurs": 27.058,
+  "personer": 1,
+  "roller": [
+   "Verkställande direktör (VD)"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 64234576.0,
+  "publicerad": "2026-12-11 17:20",
+  "kopdatum": "2026-12-10",
+  "kurs_vid_notis": 28.0,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Nordic%20Flanges%20Group%20AB%20%28publ%29",
+  "avanza": "https://www.avanza.se/sok.html?query=Nordic%20Flanges%20Group%20AB%20%28publ%29"
  }
 ]
