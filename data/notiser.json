@@ -1097,5 +1097,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Flerie%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=Flerie%20AB"
+ },
+ {
+  "tid": "2026-12-11 12:41",
+  "bolag": "Flerie AB",
+  "isin": "SE0022447348",
+  "ticker": "FLERIE.ST",
+  "belopp": 99991,
+  "snittkurs": 12.2,
+  "personer": 1,
+  "roller": [
+   "Annan medlem i bolagets administrations-, lednings- eller kontrollorgan"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": 1090252202.1549911,
+  "publicerad": "2026-12-11 12:37",
+  "kopdatum": "2026-12-10",
+  "kurs_vid_notis": 12.300000190734863,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Flerie%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Flerie%20AB"
  }
 ]
