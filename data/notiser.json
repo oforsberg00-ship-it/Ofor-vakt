@@ -1139,5 +1139,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=T%C3%A5ngen%20Industrikapital%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=T%C3%A5ngen%20Industrikapital%20AB%20%28publ%29"
+ },
+ {
+  "tid": "2026-12-11 13:21",
+  "bolag": "Flerie AB",
+  "isin": "SE0022421467",
+  "ticker": "FLERIE.ST",
+  "belopp": 993984,
+  "snittkurs": 12.4,
+  "personer": 1,
+  "roller": [
+   "Verkställande direktör (VD)"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 1134934670.1549911,
+  "publicerad": "2026-12-11 13:16",
+  "kopdatum": "2026-12-09",
+  "kurs_vid_notis": 12.699999809265137,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Flerie%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Flerie%20AB"
  }
 ]

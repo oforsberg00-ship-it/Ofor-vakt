@@ -223,5 +223,10 @@
   "ticker": "TANGEN-B.ST",
   "borsvarde_sek": null,
   "tid": 1796990162.1328533
+ },
+ "SE0022421467": {
+  "ticker": "FLERIE.ST",
+  "borsvarde_sek": 1134934670.1549911,
+  "tid": 1796991670.119895
  }
 }
