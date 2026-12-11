@@ -992,5 +992,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=ADDvise%20Group%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=ADDvise%20Group%20AB%20%28publ%29"
+ },
+ {
+  "tid": "2026-12-11 09:40",
+  "bolag": "Micropos Medical AB (publ)",
+  "isin": "SE0002834507",
+  "ticker": null,
+  "belopp": 51793,
+  "snittkurs": 1.5368,
+  "personer": 1,
+  "roller": [
+   "Verkställande direktör (VD)"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": null,
+  "publicerad": "2026-12-11 09:39",
+  "kopdatum": "2026-12-10",
+  "kurs_vid_notis": null,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Micropos%20Medical%20AB%20%28publ%29",
+  "avanza": "https://www.avanza.se/sok.html?query=Micropos%20Medical%20AB%20%28publ%29"
  }
 ]
