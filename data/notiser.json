@@ -1034,5 +1034,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Precio%20Fishbone%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=Precio%20Fishbone%20AB"
+ },
+ {
+  "tid": "2026-12-11 10:51",
+  "bolag": "Mendus AB",
+  "isin": "SE0022239950",
+  "ticker": "IMMU.ST",
+  "belopp": 104624,
+  "snittkurs": 6.6703,
+  "personer": 1,
+  "roller": [
+   "Styrelseledamot"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": 303275400.8196678,
+  "publicerad": "2026-12-11 10:37",
+  "kopdatum": "2026-12-09",
+  "kurs_vid_notis": 4.885000228881836,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Mendus%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Mendus%20AB"
  }
 ]
