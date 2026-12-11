@@ -1118,5 +1118,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Flerie%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=Flerie%20AB"
+ },
+ {
+  "tid": "2026-12-11 12:56",
+  "bolag": "Tången Industrikapital AB (publ)",
+  "isin": "SE0029278985",
+  "ticker": "TANGEN-B.ST",
+  "belopp": 465450,
+  "snittkurs": 93.09,
+  "personer": 1,
+  "roller": [
+   "Verkställande direktör (VD)"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": null,
+  "publicerad": "2026-12-11 12:55",
+  "kopdatum": "2026-12-11",
+  "kurs_vid_notis": 93.8499984741211,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=T%C3%A5ngen%20Industrikapital%20AB%20%28publ%29",
+  "avanza": "https://www.avanza.se/sok.html?query=T%C3%A5ngen%20Industrikapital%20AB%20%28publ%29"
  }
 ]
