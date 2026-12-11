@@ -1244,5 +1244,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Nordic%20Flanges%20Group%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=Nordic%20Flanges%20Group%20AB%20%28publ%29"
+ },
+ {
+  "tid": "2026-12-11 18:25",
+  "bolag": "Powercell Sweden AB (publ)",
+  "isin": "SE0006425815",
+  "ticker": "PCELL.ST",
+  "belopp": 188000,
+  "snittkurs": 18.8,
+  "personer": 1,
+  "roller": [
+   "Styrelseordförande"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 1097433828.7177944,
+  "publicerad": "2026-12-11 18:24",
+  "kopdatum": "2026-12-11",
+  "kurs_vid_notis": 18.8700008392334,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Powercell%20Sweden%20AB%20%28publ%29",
+  "avanza": "https://www.avanza.se/sok.html?query=Powercell%20Sweden%20AB%20%28publ%29"
  }
 ]

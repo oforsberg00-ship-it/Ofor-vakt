@@ -238,5 +238,10 @@
   "ticker": "NFGAB.ST",
   "borsvarde_sek": 64234576.0,
   "tid": 1797006339.5276635
+ },
+ "SE0006425815": {
+  "ticker": "PCELL.ST",
+  "borsvarde_sek": 1097433828.7177944,
+  "tid": 1797009940.0963094
  }
 }
