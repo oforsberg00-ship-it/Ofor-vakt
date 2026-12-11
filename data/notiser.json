@@ -1202,5 +1202,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Acuvi%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=Acuvi%20AB"
+ },
+ {
+  "tid": "2026-12-11 17:05",
+  "bolag": "Gentoo Media Inc",
+  "isin": "US36467X2062",
+  "ticker": "G2M.ST",
+  "belopp": 944060,
+  "snittkurs": 4.7203,
+  "personer": 1,
+  "roller": [
+   "Verkställande direktör (VD)"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 999209925.0,
+  "publicerad": "2026-12-11 17:04",
+  "kopdatum": "2026-12-11",
+  "kurs_vid_notis": 4.5,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Gentoo%20Media%20Inc",
+  "avanza": "https://www.avanza.se/sok.html?query=Gentoo%20Media%20Inc"
  }
 ]
