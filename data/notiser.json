@@ -1181,5 +1181,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Flerie%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=Flerie%20AB"
+ },
+ {
+  "tid": "2026-12-11 14:56",
+  "bolag": "Acuvi AB",
+  "isin": "SE0017833171",
+  "ticker": "ACUVI.ST",
+  "belopp": 97477,
+  "snittkurs": 5.18,
+  "personer": 1,
+  "roller": [
+   "Verkställande direktör (VD)"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 181785577.48800945,
+  "publicerad": "2026-12-11 14:50",
+  "kopdatum": "2026-12-10",
+  "kurs_vid_notis": 5.449999809265137,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Acuvi%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Acuvi%20AB"
  }
 ]
