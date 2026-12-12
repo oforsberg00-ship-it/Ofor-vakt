@@ -17,11 +17,12 @@
   "kurs_vid_notis": 1.1799999475479126,
   "skickad": true,
   "utfall": {
-   "1": -0.0042
+   "1": -0.0042,
+   "5": -0.0127
   },
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Studentbost%C3%A4der%20i%20Norden%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=Studentbost%C3%A4der%20i%20Norden%20AB%20%28publ%29",
-  "senast_kollad": "2026-12-12",
+  "senast_kollad": "2026-12-13",
   "max_20": 0.0
  },
  {
@@ -42,11 +43,12 @@
   "kurs_vid_notis": 4.21999979019165,
   "skickad": true,
   "utfall": {
-   "1": 0.0699
+   "1": 0.0699,
+   "5": 0.0723
   },
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Gentoo%20Media%20Inc.",
   "avanza": "https://www.avanza.se/sok.html?query=Gentoo%20Media%20Inc.",
-  "senast_kollad": "2026-12-12",
+  "senast_kollad": "2026-12-13",
   "max_20": 0.1374
  },
  {
@@ -67,11 +69,12 @@
   "kurs_vid_notis": 1.0399999618530273,
   "skickad": true,
   "utfall": {
-   "1": -0.024
+   "1": -0.024,
+   "5": -0.2596
   },
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=VIMAB%20Group%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=VIMAB%20Group%20AB%20%28publ%29",
-  "senast_kollad": "2026-12-12",
+  "senast_kollad": "2026-12-13",
   "max_20": -0.024
  },
  {
@@ -92,12 +95,13 @@
   "kurs_vid_notis": 71.0999984741211,
   "skickad": true,
   "utfall": {
-   "1": -0.0295
+   "1": -0.0295,
+   "5": 0.0056
   },
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Dormy%20Corporation%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=Dormy%20Corporation%20AB%20%28publ%29",
-  "senast_kollad": "2026-12-12",
-  "max_20": -0.0014
+  "senast_kollad": "2026-12-13",
+  "max_20": 0.0056
  },
  {
   "tid": "2026-12-04 16:01",
@@ -117,12 +121,13 @@
   "kurs_vid_notis": 13.300000190734863,
   "skickad": true,
   "utfall": {
-   "1": 0.0038
+   "1": 0.0038,
+   "5": 0.0075
   },
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Balco%20Group%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=Balco%20Group%20AB",
-  "senast_kollad": "2026-12-12",
-  "max_20": 0.0038
+  "senast_kollad": "2026-12-13",
+  "max_20": 0.0075
  },
  {
   "tid": "2026-12-04 17:45",
@@ -163,11 +168,12 @@
   "kurs_vid_notis": 4.199999809265137,
   "skickad": true,
   "utfall": {
-   "1": -0.0381
+   "1": -0.0381,
+   "5": -0.0286
   },
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=GASPOROX%20AB%20%28PUBL%29",
   "avanza": "https://www.avanza.se/sok.html?query=GASPOROX%20AB%20%28PUBL%29",
-  "senast_kollad": "2026-12-12",
+  "senast_kollad": "2026-12-13",
   "max_20": 0.0095
  },
  {
@@ -188,11 +194,12 @@
   "kurs_vid_notis": 2.984999895095825,
   "skickad": true,
   "utfall": {
-   "1": -0.0084
+   "1": -0.0084,
+   "5": -0.0251
   },
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Netel%20Holding%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=Netel%20Holding%20AB%20%28publ%29",
-  "senast_kollad": "2026-12-12",
+  "senast_kollad": "2026-12-13",
   "max_20": -0.0084
  },
  {
@@ -259,7 +266,7 @@
   },
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Volati%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=Volati%20AB",
-  "senast_kollad": "2026-12-12",
+  "senast_kollad": "2026-12-13",
   "max_20": 0.0534
  },
  {
@@ -284,7 +291,7 @@
   },
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Volati%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=Volati%20AB",
-  "senast_kollad": "2026-12-12",
+  "senast_kollad": "2026-12-13",
   "max_20": 0.0599
  },
  {
@@ -330,7 +337,7 @@
   },
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Gentoo%20Media%20Inc.",
   "avanza": "https://www.avanza.se/sok.html?query=Gentoo%20Media%20Inc.",
-  "senast_kollad": "2026-12-12",
+  "senast_kollad": "2026-12-13",
   "max_20": 0.069
  },
  {
@@ -355,7 +362,7 @@
   },
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=EQL%20Pharma%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=EQL%20Pharma%20AB",
-  "senast_kollad": "2026-12-12",
+  "senast_kollad": "2026-12-13",
   "max_20": -0.0553
  },
  {
@@ -401,7 +408,7 @@
   },
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Profoto%20Holding%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=Profoto%20Holding%20AB%20%28publ%29",
-  "senast_kollad": "2026-12-12",
+  "senast_kollad": "2026-12-13",
   "max_20": 0.1298
  },
  {
@@ -426,7 +433,7 @@
   },
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Nordisk%20Bergteknik%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=Nordisk%20Bergteknik%20AB%20%28publ%29",
-  "senast_kollad": "2026-12-12",
+  "senast_kollad": "2026-12-13",
   "max_20": 0.0348
  },
  {
@@ -451,7 +458,7 @@
   },
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Nordisk%20Bergteknik%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=Nordisk%20Bergteknik%20AB%20%28publ%29",
-  "senast_kollad": "2026-12-12",
+  "senast_kollad": "2026-12-13",
   "max_20": 0.0348
  },
  {
@@ -476,7 +483,7 @@
   },
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Svevik%20Industri%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=Svevik%20Industri%20AB",
-  "senast_kollad": "2026-12-12",
+  "senast_kollad": "2026-12-13",
   "max_20": 0.0101
  },
  {
@@ -522,7 +529,7 @@
   },
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Careium%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=Careium%20AB%20%28publ%29",
-  "senast_kollad": "2026-12-12",
+  "senast_kollad": "2026-12-13",
   "max_20": 0.0205
  },
  {
@@ -547,7 +554,7 @@
   },
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Brinova%20Fastigheter%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=Brinova%20Fastigheter%20AB%20%28publ%29",
-  "senast_kollad": "2026-12-12",
+  "senast_kollad": "2026-12-13",
   "max_20": 0.023
  },
  {
@@ -572,7 +579,7 @@
   },
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Gentoo%20Media%20Inc",
   "avanza": "https://www.avanza.se/sok.html?query=Gentoo%20Media%20Inc",
-  "senast_kollad": "2026-12-12",
+  "senast_kollad": "2026-12-13",
   "max_20": 0.0631
  },
  {
@@ -618,7 +625,7 @@
   },
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Studentbost%C3%A4der%20i%20Norden%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=Studentbost%C3%A4der%20i%20Norden%20AB%20%28publ%29",
-  "senast_kollad": "2026-12-12",
+  "senast_kollad": "2026-12-13",
   "max_20": 0.0043
  },
  {
@@ -643,7 +650,7 @@
   },
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=RugVista%20Group%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=RugVista%20Group%20AB%20%28publ%29",
-  "senast_kollad": "2026-12-12",
+  "senast_kollad": "2026-12-13",
   "max_20": 0.0139
  },
  {
@@ -668,7 +675,7 @@
   },
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Gentoo%20Media%20Inc.",
   "avanza": "https://www.avanza.se/sok.html?query=Gentoo%20Media%20Inc.",
-  "senast_kollad": "2026-12-12",
+  "senast_kollad": "2026-12-13",
   "max_20": 0.0
  },
  {
@@ -714,7 +721,7 @@
   },
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=IDL%20Diagnostics%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=IDL%20Diagnostics%20AB",
-  "senast_kollad": "2026-12-12",
+  "senast_kollad": "2026-12-13",
   "max_20": 0.0958
  },
  {
@@ -760,7 +767,7 @@
   },
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Gentoo%20Media%20Inc.",
   "avanza": "https://www.avanza.se/sok.html?query=Gentoo%20Media%20Inc.",
-  "senast_kollad": "2026-12-12",
+  "senast_kollad": "2026-12-13",
   "max_20": -0.0084
  },
  {
@@ -806,8 +813,8 @@
   },
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=NOTE%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=NOTE%20AB%20%28publ%29",
-  "senast_kollad": "2026-12-12",
-  "max_20": 0.0068
+  "senast_kollad": "2026-12-13",
+  "max_20": 0.0177
  },
  {
   "tid": "2026-12-09 13:21",
@@ -831,7 +838,7 @@
   },
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Orexo%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=Orexo%20AB",
-  "senast_kollad": "2026-12-12",
+  "senast_kollad": "2026-12-13",
   "max_20": -0.0217
  },
  {
