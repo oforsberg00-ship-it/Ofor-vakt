@@ -1365,5 +1365,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Micropos%20Medical%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=Micropos%20Medical%20AB%20%28publ%29"
+ },
+ {
+  "tid": "2026-12-14 13:40",
+  "bolag": "Tången Industrikapital AB (publ)",
+  "isin": "SE0029278985",
+  "ticker": "TANGEN-B.ST",
+  "belopp": 499958,
+  "snittkurs": 93.05,
+  "personer": 1,
+  "roller": [
+   "Styrelseordförande"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": null,
+  "publicerad": "2026-12-14 13:37",
+  "kopdatum": "2026-12-14",
+  "kurs_vid_notis": 93.5,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=T%C3%A5ngen%20Industrikapital%20AB%20%28publ%29",
+  "avanza": "https://www.avanza.se/sok.html?query=T%C3%A5ngen%20Industrikapital%20AB%20%28publ%29"
  }
 ]
