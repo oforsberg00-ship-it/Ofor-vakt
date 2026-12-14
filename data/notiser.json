@@ -1428,5 +1428,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Saniona%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=Saniona%20AB"
+ },
+ {
+  "tid": "2026-12-14 19:55",
+  "bolag": "Webrock Ventures AB",
+  "isin": "SE0016278139",
+  "ticker": "WRV.ST",
+  "belopp": 750000,
+  "snittkurs": 3.0,
+  "personer": 1,
+  "roller": [
+   "Verkställande direktör (VD)"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 62040835.99568057,
+  "publicerad": "2026-12-14 19:51",
+  "kopdatum": "2026-12-14",
+  "kurs_vid_notis": 2.700000047683716,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Webrock%20Ventures%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Webrock%20Ventures%20AB"
  }
 ]
