@@ -1323,5 +1323,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Micropos%20Medical%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=Micropos%20Medical%20AB%20%28publ%29"
+ },
+ {
+  "tid": "2026-12-14 09:05",
+  "bolag": "Safestate Group AB",
+  "isin": "SE0019763988",
+  "ticker": null,
+  "belopp": 34450830,
+  "snittkurs": 15.0,
+  "personer": 1,
+  "roller": [
+   "Styrelseordförande"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": null,
+  "publicerad": "2026-12-14 09:00",
+  "kopdatum": "2026-12-11",
+  "kurs_vid_notis": null,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Safestate%20Group%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Safestate%20Group%20AB"
  }
 ]

@@ -253,5 +253,10 @@
   "ticker": "BURE.ST",
   "borsvarde_sek": 22941184904.8,
   "tid": 1797060946.467951
+ },
+ "SE0019763988": {
+  "ticker": null,
+  "borsvarde_sek": null,
+  "tid": 1797235543.2992897
  }
 }
