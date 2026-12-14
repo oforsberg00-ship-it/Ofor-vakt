@@ -258,5 +258,10 @@
   "ticker": null,
   "borsvarde_sek": null,
   "tid": 1797235543.2992897
+ },
+ "SE0029856053": {
+  "ticker": "SVEAF-B.ST",
+  "borsvarde_sek": 11272089540.63034,
+  "tid": 1797239765.185603
  }
 }
