@@ -303,5 +303,10 @@
   "ticker": "UTG.ST",
   "borsvarde_sek": 231703164.0,
   "tid": 1797321044.44569
+ },
+ "SE0000101370": {
+  "ticker": "BERG-B.ST",
+  "borsvarde_sek": 7093197031.5,
+  "tid": 1797321332.3652604
  }
 }
