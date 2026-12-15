@@ -1512,5 +1512,47 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Heba%20Fastighets%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=Heba%20Fastighets%20AB"
+ },
+ {
+  "tid": "2026-12-15 11:46",
+  "bolag": "Nordisk Bergteknik AB (publ)",
+  "isin": "SE0015812128",
+  "ticker": "NORB-B.ST",
+  "belopp": 87511,
+  "snittkurs": 7.58,
+  "personer": 1,
+  "roller": [
+   "Styrelseordförande"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 437297296.2379203,
+  "publicerad": "2026-12-15 11:42",
+  "kopdatum": "2026-12-08",
+  "kurs_vid_notis": 7.639999866485596,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Nordisk%20Bergteknik%20AB%20%28publ%29",
+  "avanza": "https://www.avanza.se/sok.html?query=Nordisk%20Bergteknik%20AB%20%28publ%29"
+ },
+ {
+  "tid": "2026-12-15 11:46",
+  "bolag": "Orexo AB",
+  "isin": "",
+  "ticker": "ORX.ST",
+  "belopp": 201000,
+  "snittkurs": 0.67,
+  "personer": 1,
+  "roller": [
+   "Styrelseordförande"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 36455388.41282427,
+  "publicerad": "2026-12-15 11:39",
+  "kopdatum": "2026-12-15",
+  "kurs_vid_notis": 0.6499999761581421,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Orexo%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Orexo%20AB"
  }
 ]
