@@ -1680,5 +1680,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Gentoo%20Media%20Inc",
   "avanza": "https://www.avanza.se/sok.html?query=Gentoo%20Media%20Inc"
+ },
+ {
+  "tid": "2026-12-15 17:10",
+  "bolag": "BioInvent International AB",
+  "isin": "SE0015244520",
+  "ticker": "BINV.ST",
+  "belopp": 67200,
+  "snittkurs": 1.12,
+  "personer": 1,
+  "roller": [
+   "Styrelseledamot"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": 145710358.0831144,
+  "publicerad": "2026-12-15 17:07",
+  "kopdatum": "2026-12-11",
+  "kurs_vid_notis": 1.315999984741211,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=BioInvent%20International%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=BioInvent%20International%20AB"
  }
 ]
