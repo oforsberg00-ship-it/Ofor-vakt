@@ -1701,5 +1701,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=BioInvent%20International%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=BioInvent%20International%20AB"
+ },
+ {
+  "tid": "2026-12-15 22:25",
+  "bolag": "Studsvik AB",
+  "isin": "SE0000653230",
+  "ticker": "SVIK.ST",
+  "belopp": 7001971,
+  "snittkurs": 197.528,
+  "personer": 1,
+  "roller": [
+   "Ekonomichef/finanschef/finansdirektör"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 1650358171.462555,
+  "publicerad": "2026-12-15 22:23",
+  "kopdatum": "2026-12-15",
+  "kurs_vid_notis": 197.8000030517578,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Studsvik%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Studsvik%20AB"
  }
 ]
