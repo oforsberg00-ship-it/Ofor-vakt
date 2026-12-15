@@ -1449,5 +1449,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Webrock%20Ventures%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=Webrock%20Ventures%20AB"
+ },
+ {
+  "tid": "2026-12-15 08:50",
+  "bolag": "Unlimited Travel Group UTG AB (publ)",
+  "isin": "SE0001834821",
+  "ticker": "UTG.ST",
+  "belopp": 282650,
+  "snittkurs": 19.52,
+  "personer": 1,
+  "roller": [
+   "Styrelseledamot"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": 231703164.0,
+  "publicerad": "2026-12-15 08:47",
+  "kopdatum": "2026-12-14",
+  "kurs_vid_notis": 19.8,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Unlimited%20Travel%20Group%20UTG%20AB%20%28publ%29",
+  "avanza": "https://www.avanza.se/sok.html?query=Unlimited%20Travel%20Group%20UTG%20AB%20%28publ%29"
  }
 ]
