@@ -1796,5 +1796,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Inission%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=Inission%20AB"
+ },
+ {
+  "tid": "2026-12-16 15:15",
+  "bolag": "Agtira AB",
+  "isin": "SE0008588354",
+  "ticker": "AGTIRA-B.ST",
+  "belopp": 50457,
+  "snittkurs": 2.1896,
+  "personer": 1,
+  "roller": [
+   "Styrelseledamot"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": 286782922.16285706,
+  "publicerad": "2026-12-16 15:14",
+  "kopdatum": "2026-12-16",
+  "kurs_vid_notis": 2.1700000762939453,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Agtira%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Agtira%20AB"
  }
 ]
