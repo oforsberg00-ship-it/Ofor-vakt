@@ -1859,5 +1859,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Mofast%20AB%20%28Publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=Mofast%20AB%20%28Publ%29"
+ },
+ {
+  "tid": "2026-12-16 21:15",
+  "bolag": "Nordisk Bergteknik AB (publ)",
+  "isin": "SE0015812128",
+  "ticker": "NORB-B.ST",
+  "belopp": 65104,
+  "snittkurs": 7.7,
+  "personer": 1,
+  "roller": [
+   "Styrelseordförande"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 437297296.2379203,
+  "publicerad": "2026-12-16 21:10",
+  "kopdatum": "2026-12-16",
+  "kurs_vid_notis": 7.840000152587891,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Nordisk%20Bergteknik%20AB%20%28publ%29",
+  "avanza": "https://www.avanza.se/sok.html?query=Nordisk%20Bergteknik%20AB%20%28publ%29"
  }
 ]
