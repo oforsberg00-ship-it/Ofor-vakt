@@ -358,5 +358,10 @@
   "ticker": null,
   "borsvarde_sek": null,
   "tid": 1797433274.82236
+ },
+ "SE0005190238": {
+  "ticker": "TEL2-B.ST",
+  "borsvarde_sek": 114292876029.63503,
+  "tid": 1797438667.877985
  }
 }
