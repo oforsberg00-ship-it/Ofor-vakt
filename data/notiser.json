@@ -1775,5 +1775,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=CANTARGIA%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=CANTARGIA%20AB"
+ },
+ {
+  "tid": "2026-12-16 14:10",
+  "bolag": "Inission AB",
+  "isin": "SE0016275069",
+  "ticker": "INISS-B.ST",
+  "belopp": 79460,
+  "snittkurs": 0.02,
+  "personer": 1,
+  "roller": [
+   "Styrelseordförande"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 1790548805.5917435,
+  "publicerad": "2026-12-16 14:06",
+  "kopdatum": "2026-12-14",
+  "kurs_vid_notis": 77.5999984741211,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Inission%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Inission%20AB"
  }
 ]
