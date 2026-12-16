@@ -1754,5 +1754,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=BioInvent%20International%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=BioInvent%20International%20AB"
+ },
+ {
+  "tid": "2026-12-16 10:45",
+  "bolag": "CANTARGIA AB",
+  "isin": "SE0006371126",
+  "ticker": "CANTA.ST",
+  "belopp": 61640,
+  "snittkurs": 1.169,
+  "personer": 1,
+  "roller": [
+   "Ekonomichef/finanschef/finansdirektör"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 349047905.09269667,
+  "publicerad": "2026-12-16 10:38",
+  "kopdatum": "2026-12-16",
+  "kurs_vid_notis": 1.2380000352859497,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=CANTARGIA%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=CANTARGIA%20AB"
  }
 ]
