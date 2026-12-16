@@ -1817,5 +1817,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Agtira%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=Agtira%20AB"
+ },
+ {
+  "tid": "2026-12-16 16:01",
+  "bolag": "Prolight Diagnostics AB",
+  "isin": "SE0003618230",
+  "ticker": null,
+  "belopp": 116830,
+  "snittkurs": 16.69,
+  "personer": 1,
+  "roller": [
+   "Styrelseledamot"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": null,
+  "publicerad": "2026-12-16 15:54",
+  "kopdatum": "2026-12-16",
+  "kurs_vid_notis": null,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Prolight%20Diagnostics%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Prolight%20Diagnostics%20AB"
  }
 ]

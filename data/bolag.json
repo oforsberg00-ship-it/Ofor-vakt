@@ -353,5 +353,10 @@
   "ticker": "AGTIRA-B.ST",
   "borsvarde_sek": 286782922.16285706,
   "tid": 1797430544.8617005
+ },
+ "SE0003618230": {
+  "ticker": null,
+  "borsvarde_sek": null,
+  "tid": 1797433274.82236
  }
 }
