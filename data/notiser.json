@@ -2010,5 +2010,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=EQL%20Pharma%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=EQL%20Pharma%20AB"
+ },
+ {
+  "tid": "2026-12-17 12:01",
+  "bolag": "Ogunsen AB (publ)",
+  "isin": "SE0008406151",
+  "ticker": "OGUN-B.ST",
+  "belopp": 100531,
+  "snittkurs": 25.89,
+  "personer": 1,
+  "roller": [
+   "Verkställande direktör (VD), Annan ledande befattningshavare"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 281867468.2079315,
+  "publicerad": "2026-12-17 11:57",
+  "kopdatum": "2026-12-17",
+  "kurs_vid_notis": 26.200000762939453,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Ogunsen%20AB%20%28publ%29",
+  "avanza": "https://www.avanza.se/sok.html?query=Ogunsen%20AB%20%28publ%29"
  }
 ]
