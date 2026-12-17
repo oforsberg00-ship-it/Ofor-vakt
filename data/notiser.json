@@ -2115,5 +2115,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Saniona%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=Saniona%20AB"
+ },
+ {
+  "tid": "2026-12-17 17:55",
+  "bolag": "Saniona AB",
+  "isin": "SE0005794617",
+  "ticker": "SANION.ST",
+  "belopp": 108404,
+  "snittkurs": 9.2,
+  "personer": 1,
+  "roller": [
+   "Annan ledande befattningshavare"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": 1265046172.8445683,
+  "publicerad": "2026-12-17 17:50",
+  "kopdatum": "2026-12-11",
+  "kurs_vid_notis": 9.739999771118164,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Saniona%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Saniona%20AB"
  }
 ]
