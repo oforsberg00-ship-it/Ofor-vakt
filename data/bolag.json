@@ -393,5 +393,10 @@
   "ticker": null,
   "borsvarde_sek": null,
   "tid": 1797512461.9036806
+ },
+ "SE0020848356": {
+  "ticker": "RUSTA.ST",
+  "borsvarde_sek": 13125647572.856598,
+  "tid": 1797516126.3980277
  }
 }
