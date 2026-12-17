@@ -1989,5 +1989,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=AlzeCure%20Pharma%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=AlzeCure%20Pharma%20AB"
+ },
+ {
+  "tid": "2026-12-17 11:30",
+  "bolag": "EQL Pharma AB",
+  "isin": "SE0005497732",
+  "ticker": "EQL.ST",
+  "belopp": 614885,
+  "snittkurs": 23.8346,
+  "personer": 1,
+  "roller": [
+   "Styrelseordförande"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 730857847.5,
+  "publicerad": "2026-12-17 11:29",
+  "kopdatum": "2026-12-16",
+  "kurs_vid_notis": 24.75,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=EQL%20Pharma%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=EQL%20Pharma%20AB"
  }
 ]
