@@ -2031,5 +2031,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Ogunsen%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=Ogunsen%20AB%20%28publ%29"
+ },
+ {
+  "tid": "2026-12-17 12:10",
+  "bolag": "Transiro Holding AB",
+  "isin": "SE0009242027",
+  "ticker": null,
+  "belopp": 80842,
+  "snittkurs": 0.0337,
+  "personer": 1,
+  "roller": [
+   "Verkställande direktör (VD)"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": null,
+  "publicerad": "2026-12-17 12:06",
+  "kopdatum": "2026-12-15",
+  "kurs_vid_notis": null,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Transiro%20Holding%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Transiro%20Holding%20AB"
  }
 ]

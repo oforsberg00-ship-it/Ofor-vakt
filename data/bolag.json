@@ -383,5 +383,10 @@
   "ticker": "OGUN-B.ST",
   "borsvarde_sek": 281867468.2079315,
   "tid": 1797505281.0868351
+ },
+ "SE0009242027": {
+  "ticker": null,
+  "borsvarde_sek": null,
+  "tid": 1797505835.2678282
  }
 }
