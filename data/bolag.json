@@ -142,7 +142,7 @@
  "SE0002834507": {
   "ticker": null,
   "borsvarde_sek": null,
-  "tid": 1796803857.31197
+  "tid": 1797496861.3230543
  },
  "SE0001161654": {
   "ticker": "NOTE.ST",
@@ -368,5 +368,10 @@
   "ticker": null,
   "borsvarde_sek": null,
   "tid": 1797447332.5701265
+ },
+ "CA46016U1084": {
+  "ticker": "IPCO.ST",
+  "borsvarde_sek": 27239252720.46295,
+  "tid": 1797496861.8225036
  }
 }
