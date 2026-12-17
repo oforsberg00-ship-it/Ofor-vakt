@@ -1947,5 +1947,47 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Nodebis%20Applications%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=Nodebis%20Applications%20AB%20%28publ%29"
+ },
+ {
+  "tid": "2026-12-17 10:06",
+  "bolag": "Mofast AB (Publ)",
+  "isin": "SE0012596120",
+  "ticker": null,
+  "belopp": 457447,
+  "snittkurs": 12.9,
+  "personer": 1,
+  "roller": [
+   "Verkställande direktör (VD)"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": null,
+  "publicerad": "2026-12-17 09:52",
+  "kopdatum": "2026-12-16",
+  "kurs_vid_notis": null,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Mofast%20AB%20%28Publ%29",
+  "avanza": "https://www.avanza.se/sok.html?query=Mofast%20AB%20%28Publ%29"
+ },
+ {
+  "tid": "2026-12-17 10:06",
+  "bolag": "AlzeCure Pharma AB",
+  "isin": "SE0010133785",
+  "ticker": "ALZCUR.ST",
+  "belopp": 198320,
+  "snittkurs": 6.057,
+  "personer": 1,
+  "roller": [
+   "Styrelseledamot"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": 919461796.885407,
+  "publicerad": "2026-12-17 09:51",
+  "kopdatum": "2026-12-15",
+  "kurs_vid_notis": 6.21999979019165,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=AlzeCure%20Pharma%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=AlzeCure%20Pharma%20AB"
  }
 ]
