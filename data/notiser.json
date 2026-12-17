@@ -1926,5 +1926,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Micropos%20Medical%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=Micropos%20Medical%20AB%20%28publ%29"
+ },
+ {
+  "tid": "2026-12-17 09:46",
+  "bolag": "Nodebis Applications AB (publ)",
+  "isin": "SE0020846392",
+  "ticker": null,
+  "belopp": 999900,
+  "snittkurs": 22.22,
+  "personer": 1,
+  "roller": [
+   "Styrelseledamot"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": null,
+  "publicerad": "2026-12-17 09:41",
+  "kopdatum": "2026-12-14",
+  "kurs_vid_notis": null,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Nodebis%20Applications%20AB%20%28publ%29",
+  "avanza": "https://www.avanza.se/sok.html?query=Nodebis%20Applications%20AB%20%28publ%29"
  }
 ]
