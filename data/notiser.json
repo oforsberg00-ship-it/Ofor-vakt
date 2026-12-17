@@ -2073,5 +2073,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=BioInvent%20International%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=BioInvent%20International%20AB"
+ },
+ {
+  "tid": "2026-12-17 14:01",
+  "bolag": "Zenergy AB",
+  "isin": "SE0010413658",
+  "ticker": null,
+  "belopp": 112200,
+  "snittkurs": 0.028,
+  "personer": 1,
+  "roller": [
+   "Verkställande direktör (VD)"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": null,
+  "publicerad": "2026-12-17 13:56",
+  "kopdatum": "2026-12-17",
+  "kurs_vid_notis": null,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Zenergy%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Zenergy%20AB"
  }
 ]
