@@ -2349,5 +2349,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Studentbost%C3%A4der%20i%20Norden%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=Studentbost%C3%A4der%20i%20Norden%20AB%20%28publ%29"
+ },
+ {
+  "tid": "2026-12-18 16:25",
+  "bolag": "Nordisk Bergteknik AB (publ)",
+  "isin": "SE0015812128",
+  "ticker": "NORB-B.ST",
+  "belopp": 78600,
+  "snittkurs": 7.86,
+  "personer": 1,
+  "roller": [
+   "Styrelseordförande"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 437297296.2379203,
+  "publicerad": "2026-12-18 16:22",
+  "kopdatum": "2026-12-18",
+  "kurs_vid_notis": 7.920000076293945,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Nordisk%20Bergteknik%20AB%20%28publ%29",
+  "avanza": "https://www.avanza.se/sok.html?query=Nordisk%20Bergteknik%20AB%20%28publ%29"
  }
 ]
