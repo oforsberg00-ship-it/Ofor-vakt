@@ -423,5 +423,10 @@
   "ticker": "IMMU.ST",
   "borsvarde_sek": 310414930.0,
   "tid": 1797601267.7621448
+ },
+ "SE0017483506": {
+  "ticker": "INSTAL.ST",
+  "borsvarde_sek": 12136964559.31128,
+  "tid": 1797604280.8857596
  }
 }
