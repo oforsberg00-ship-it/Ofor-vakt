@@ -2160,5 +2160,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=ONLINE%20BRANDS%20NORDIC%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=ONLINE%20BRANDS%20NORDIC%20AB"
+ },
+ {
+  "tid": "2026-12-18 09:20",
+  "bolag": "Prolight Diagnostics",
+  "isin": "SE0003618230",
+  "ticker": null,
+  "belopp": 118860,
+  "snittkurs": 16.98,
+  "personer": 1,
+  "roller": [
+   "Styrelseordförande"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": null,
+  "publicerad": "2026-12-18 09:17",
+  "kopdatum": "2026-12-18",
+  "kurs_vid_notis": null,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Prolight%20Diagnostics",
+  "avanza": "https://www.avanza.se/sok.html?query=Prolight%20Diagnostics"
  }
 ]
