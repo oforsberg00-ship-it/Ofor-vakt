@@ -2412,5 +2412,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Nodebis%20Applications%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=Nodebis%20Applications%20AB%20%28publ%29"
+ },
+ {
+  "tid": "2026-12-18 22:45",
+  "bolag": "Sleep Cycle AB (publ)",
+  "isin": "SE0015961404",
+  "ticker": "SLEEP.ST",
+  "belopp": 98000,
+  "snittkurs": 24.5,
+  "personer": 1,
+  "roller": [
+   "Verkställande direktör (VD)"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 2836074318.75,
+  "publicerad": "2026-12-18 22:41",
+  "kopdatum": "2026-12-15",
+  "kurs_vid_notis": 25.5,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Sleep%20Cycle%20AB%20%28publ%29",
+  "avanza": "https://www.avanza.se/sok.html?query=Sleep%20Cycle%20AB%20%28publ%29"
  }
 ]
