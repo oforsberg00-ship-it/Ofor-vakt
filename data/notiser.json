@@ -2265,5 +2265,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Ogunsen%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=Ogunsen%20AB%20%28publ%29"
+ },
+ {
+  "tid": "2026-12-18 13:21",
+  "bolag": "Lyckegård Group AB",
+  "isin": "SE0017160575",
+  "ticker": "LYGRD.ST",
+  "belopp": 9521479,
+  "snittkurs": 2.4,
+  "personer": 1,
+  "roller": [
+   "Styrelseledamot"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": 172198335.57271385,
+  "publicerad": "2026-12-18 13:17",
+  "kopdatum": "2026-12-17",
+  "kurs_vid_notis": 2.5299999713897705,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Lyckeg%C3%A5rd%20Group%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Lyckeg%C3%A5rd%20Group%20AB"
  }
 ]
