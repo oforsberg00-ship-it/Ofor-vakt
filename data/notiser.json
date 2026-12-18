@@ -2223,5 +2223,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Corem%20Property%20Group%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=Corem%20Property%20Group%20AB"
+ },
+ {
+  "tid": "2026-12-18 10:01",
+  "bolag": "Sleep Cycle AB (publ)",
+  "isin": "SE0015961404",
+  "ticker": "SLEEP.ST",
+  "belopp": 3000000,
+  "snittkurs": 24.5,
+  "personer": 1,
+  "roller": [
+   "Verkställande direktör (VD)"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 2836074318.75,
+  "publicerad": "2026-12-18 09:51",
+  "kopdatum": "2026-12-16",
+  "kurs_vid_notis": 25.25,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Sleep%20Cycle%20AB%20%28publ%29",
+  "avanza": "https://www.avanza.se/sok.html?query=Sleep%20Cycle%20AB%20%28publ%29"
  }
 ]
