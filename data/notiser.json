@@ -2181,5 +2181,47 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Prolight%20Diagnostics",
   "avanza": "https://www.avanza.se/sok.html?query=Prolight%20Diagnostics"
+ },
+ {
+  "tid": "2026-12-18 09:31",
+  "bolag": "Absolent Air Care Group AB",
+  "isin": "SE0006256558",
+  "ticker": "ABSO.ST",
+  "belopp": 52335,
+  "snittkurs": 209.34,
+  "personer": 1,
+  "roller": [
+   "Styrelseledamot"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": 2784958128.0,
+  "publicerad": "2026-12-18 09:22",
+  "kopdatum": "2026-12-16",
+  "kurs_vid_notis": 246.0,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Absolent%20Air%20Care%20Group%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Absolent%20Air%20Care%20Group%20AB"
+ },
+ {
+  "tid": "2026-12-18 09:31",
+  "bolag": "Corem Property Group AB",
+  "isin": "SE0010714287",
+  "ticker": "CORE-B.ST",
+  "belopp": 1397000,
+  "snittkurs": 2.54,
+  "personer": 1,
+  "roller": [
+   "Verkställande direktör (VD)"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 2894703190.8618183,
+  "publicerad": "2026-12-18 09:19",
+  "kopdatum": "2026-12-17",
+  "kurs_vid_notis": 2.5420000553131104,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Corem%20Property%20Group%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Corem%20Property%20Group%20AB"
  }
 ]
