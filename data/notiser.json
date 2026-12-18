@@ -2244,5 +2244,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Sleep%20Cycle%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=Sleep%20Cycle%20AB%20%28publ%29"
+ },
+ {
+  "tid": "2026-12-18 11:15",
+  "bolag": "Ogunsen AB (publ)",
+  "isin": "SE0008406151",
+  "ticker": "OGUN-B.ST",
+  "belopp": 100531,
+  "snittkurs": 25.89,
+  "personer": 1,
+  "roller": [
+   "Annan ledande befattningshavare"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": 281867468.2079315,
+  "publicerad": "2026-12-18 11:13",
+  "kopdatum": "2026-12-17",
+  "kurs_vid_notis": 26.399999618530273,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Ogunsen%20AB%20%28publ%29",
+  "avanza": "https://www.avanza.se/sok.html?query=Ogunsen%20AB%20%28publ%29"
  }
 ]
