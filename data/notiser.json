@@ -2370,5 +2370,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Nordisk%20Bergteknik%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=Nordisk%20Bergteknik%20AB%20%28publ%29"
+ },
+ {
+  "tid": "2026-12-18 16:55",
+  "bolag": "Skolon AB",
+  "isin": "SE0017615784",
+  "ticker": "SKOLON.ST",
+  "belopp": 9659410,
+  "snittkurs": 19.0,
+  "personer": 1,
+  "roller": [
+   "Styrelseledamot"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": 536188820.25146484,
+  "publicerad": "2026-12-18 16:50",
+  "kopdatum": "2026-12-18",
+  "kurs_vid_notis": 20.200000762939453,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Skolon%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Skolon%20AB"
  }
 ]
