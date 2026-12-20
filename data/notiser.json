@@ -2454,5 +2454,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Sleep%20Cycle%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=Sleep%20Cycle%20AB%20%28publ%29"
+ },
+ {
+  "tid": "2026-12-20 12:40",
+  "bolag": "BE Group AB (publ)",
+  "isin": "SE0001852211",
+  "ticker": "BEGR.ST",
+  "belopp": 66560,
+  "snittkurs": 25.6,
+  "personer": 1,
+  "roller": [
+   "Ekonomichef/finanschef/finansdirektör"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 496607553.0,
+  "publicerad": "2026-12-20 12:39",
+  "kopdatum": "2026-12-18",
+  "kurs_vid_notis": 25.5,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=BE%20Group%20AB%20%28publ%29",
+  "avanza": "https://www.avanza.se/sok.html?query=BE%20Group%20AB%20%28publ%29"
  }
 ]
