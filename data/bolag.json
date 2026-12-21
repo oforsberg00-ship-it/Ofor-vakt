@@ -453,5 +453,10 @@
   "ticker": "PDX.ST",
   "borsvarde_sek": 13479990798.156738,
   "tid": 1797838536.6478076
+ },
+ "SE0009580756": {
+  "ticker": null,
+  "borsvarde_sek": null,
+  "tid": 1797845161.0161452
  }
 }
