@@ -2580,5 +2580,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Gentoo%20Media%20Inc",
   "avanza": "https://www.avanza.se/sok.html?query=Gentoo%20Media%20Inc"
+ },
+ {
+  "tid": "2026-12-21 16:05",
+  "bolag": "EQL Pharma AB",
+  "isin": "SE0005497732",
+  "ticker": "EQL.ST",
+  "belopp": 1431000,
+  "snittkurs": 23.85,
+  "personer": 1,
+  "roller": [
+   "Styrelseordförande"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 730857847.5,
+  "publicerad": "2026-12-21 16:02",
+  "kopdatum": "2026-12-21",
+  "kurs_vid_notis": 24.5,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=EQL%20Pharma%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=EQL%20Pharma%20AB"
  }
 ]
