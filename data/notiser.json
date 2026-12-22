@@ -2706,5 +2706,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Biovica%20International%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=Biovica%20International%20AB"
+ },
+ {
+  "tid": "2026-12-22 23:45",
+  "bolag": "Corem Property Group AB",
+  "isin": "SE0010714287",
+  "ticker": "CORE-B.ST",
+  "belopp": 2595887,
+  "snittkurs": 2.4873,
+  "personer": 1,
+  "roller": [
+   "Verkställande direktör (VD)"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 2894703190.8618183,
+  "publicerad": "2026-12-22 23:43",
+  "kopdatum": "2026-12-22",
+  "kurs_vid_notis": 2.497999906539917,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Corem%20Property%20Group%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Corem%20Property%20Group%20AB"
  }
 ]
