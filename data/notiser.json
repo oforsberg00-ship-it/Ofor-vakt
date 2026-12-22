@@ -2664,5 +2664,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Mendus%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=Mendus%20AB"
+ },
+ {
+  "tid": "2026-12-22 10:26",
+  "bolag": "W5 Solutions AB (publ)",
+  "isin": "SE0016786040",
+  "ticker": "W5.ST",
+  "belopp": 1563650,
+  "snittkurs": 28.43,
+  "personer": 1,
+  "roller": [
+   "Styrelseledamot"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": 625896672.0,
+  "publicerad": "2026-12-22 10:20",
+  "kopdatum": "2026-12-21",
+  "kurs_vid_notis": 32.0,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=W5%20Solutions%20AB%20%28publ%29",
+  "avanza": "https://www.avanza.se/sok.html?query=W5%20Solutions%20AB%20%28publ%29"
  }
 ]
