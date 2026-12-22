@@ -463,5 +463,10 @@
   "ticker": null,
   "borsvarde_sek": null,
   "tid": 1797853535.271489
+ },
+ "SE0002148817": {
+  "ticker": "HNSA.ST",
+  "borsvarde_sek": 3011965380.6,
+  "tid": 1797925544.6894999
  }
 }
