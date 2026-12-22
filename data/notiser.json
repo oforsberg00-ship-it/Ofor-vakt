@@ -2601,5 +2601,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=EQL%20Pharma%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=EQL%20Pharma%20AB"
+ },
+ {
+  "tid": "2026-12-22 06:45",
+  "bolag": "Skolon AB",
+  "isin": "SE0017615784",
+  "ticker": "SKOLON.ST",
+  "belopp": 130449,
+  "snittkurs": 21.35,
+  "personer": 1,
+  "roller": [
+   "Styrelseledamot"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": 536188820.25146484,
+  "publicerad": "2026-12-22 06:41",
+  "kopdatum": "2026-12-21",
+  "kurs_vid_notis": 22.2,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Skolon%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Skolon%20AB"
  }
 ]
