@@ -2643,5 +2643,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Hansa%20Biopharma%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=Hansa%20Biopharma%20AB"
+ },
+ {
+  "tid": "2026-12-22 09:40",
+  "bolag": "Mendus AB",
+  "isin": "SE0020541563",
+  "ticker": "IMMU.ST",
+  "belopp": 104625,
+  "snittkurs": 4.2242,
+  "personer": 1,
+  "roller": [
+   "Styrelseledamot"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": 310414930.0,
+  "publicerad": "2026-12-22 09:38",
+  "kopdatum": "2026-12-22",
+  "kurs_vid_notis": 4.885000228881836,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Mendus%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Mendus%20AB"
  }
 ]
