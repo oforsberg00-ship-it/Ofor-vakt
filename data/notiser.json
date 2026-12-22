@@ -2685,5 +2685,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=W5%20Solutions%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=W5%20Solutions%20AB%20%28publ%29"
+ },
+ {
+  "tid": "2026-12-22 17:06",
+  "bolag": "Biovica International AB",
+  "isin": "SE0008613731",
+  "ticker": "BIOVIC-B.ST",
+  "belopp": 51232,
+  "snittkurs": 0.3444,
+  "personer": 1,
+  "roller": [
+   "Styrelseledamot"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": 101293186.88816464,
+  "publicerad": "2026-12-22 17:00",
+  "kopdatum": "2026-12-22",
+  "kurs_vid_notis": 0.34700000286102295,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Biovica%20International%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Biovica%20International%20AB"
  }
 ]
