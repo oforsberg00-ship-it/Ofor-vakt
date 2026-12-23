@@ -2727,5 +2727,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Corem%20Property%20Group%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=Corem%20Property%20Group%20AB"
+ },
+ {
+  "tid": "2026-12-23 08:55",
+  "bolag": "SVEVIK INDUSTRI",
+  "isin": "SE0029300953",
+  "ticker": "SVEVIK.ST",
+  "belopp": 499787,
+  "snittkurs": 49.9787,
+  "personer": 1,
+  "roller": [
+   "Styrelseledamot"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": 616748600.0,
+  "publicerad": "2026-12-23 08:53",
+  "kopdatum": "2026-12-22",
+  "kurs_vid_notis": 50.0,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=SVEVIK%20INDUSTRI",
+  "avanza": "https://www.avanza.se/sok.html?query=SVEVIK%20INDUSTRI"
  }
 ]
