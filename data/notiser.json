@@ -2853,5 +2853,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Bergs%20Securities%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=Bergs%20Securities%20AB"
+ },
+ {
+  "tid": "2026-12-23 15:10",
+  "bolag": "Stillfront Group AB (publ)",
+  "isin": "SE0015346135",
+  "ticker": "SF.ST",
+  "belopp": 637000,
+  "snittkurs": 6.37,
+  "personer": 1,
+  "roller": [
+   "Verkställande direktör (VD)"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 3418916081.9490337,
+  "publicerad": "2026-12-23 15:09",
+  "kopdatum": "2026-12-22",
+  "kurs_vid_notis": 6.614999771118164,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Stillfront%20Group%20AB%20%28publ%29",
+  "avanza": "https://www.avanza.se/sok.html?query=Stillfront%20Group%20AB%20%28publ%29"
  }
 ]
