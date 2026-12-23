@@ -508,5 +508,10 @@
   "ticker": null,
   "borsvarde_sek": null,
   "tid": 1798024565.290032
+ },
+ "SE0015961982": {
+  "ticker": "VIMIAN.ST",
+  "borsvarde_sek": 23789930075.50818,
+  "tid": 1798030867.6026483
  }
 }
