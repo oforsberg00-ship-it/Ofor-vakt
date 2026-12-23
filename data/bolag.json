@@ -523,5 +523,10 @@
   "ticker": null,
   "borsvarde_sek": null,
   "tid": 1798041690.9945629
+ },
+ "SE0000950982": {
+  "ticker": "SINT.ST",
+  "borsvarde_sek": 915500170.0,
+  "tid": 1798042905.524545
  }
 }

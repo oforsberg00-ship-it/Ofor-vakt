@@ -2916,5 +2916,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Vidhance%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=Vidhance%20AB"
+ },
+ {
+  "tid": "2026-12-23 17:21",
+  "bolag": "SinterCast AB",
+  "isin": "SE0000950982",
+  "ticker": "SINT.ST",
+  "belopp": 317500,
+  "snittkurs": 127.0,
+  "personer": 1,
+  "roller": [
+   "Ekonomichef/finanschef/finansdirektör"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 915500170.0,
+  "publicerad": "2026-12-23 17:17",
+  "kopdatum": "2026-12-23",
+  "kurs_vid_notis": 130.0,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=SinterCast%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=SinterCast%20AB"
  }
 ]
