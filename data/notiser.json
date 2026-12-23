@@ -2895,5 +2895,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=TagMaster%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=TagMaster%20AB"
+ },
+ {
+  "tid": "2026-12-23 17:01",
+  "bolag": "Vidhance AB",
+  "isin": "SE0021309937",
+  "ticker": null,
+  "belopp": 79794,
+  "snittkurs": 6.1674,
+  "personer": 1,
+  "roller": [
+   "Styrelseledamot"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": null,
+  "publicerad": "2026-12-23 16:58",
+  "kopdatum": "2026-12-23",
+  "kurs_vid_notis": null,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Vidhance%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Vidhance%20AB"
  }
 ]

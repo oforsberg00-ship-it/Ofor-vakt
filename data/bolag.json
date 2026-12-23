@@ -518,5 +518,10 @@
   "ticker": "SF.ST",
   "borsvarde_sek": 3418916081.9490337,
   "tid": 1798035048.230296
+ },
+ "SE0021309937": {
+  "ticker": null,
+  "borsvarde_sek": null,
+  "tid": 1798041690.9945629
  }
 }
