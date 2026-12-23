@@ -2832,5 +2832,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=TagMaster%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=TagMaster%20AB"
+ },
+ {
+  "tid": "2026-12-23 15:05",
+  "bolag": "Bergs Securities AB",
+  "isin": "SE0015950399",
+  "ticker": "TAGM-B.ST",
+  "belopp": 10254325,
+  "snittkurs": 25.0,
+  "personer": 1,
+  "roller": [
+   "Styrelseledamot"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": 420384007.3751755,
+  "publicerad": "2026-12-23 15:01",
+  "kopdatum": "2026-12-23",
+  "kurs_vid_notis": 29.700000762939453,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Bergs%20Securities%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Bergs%20Securities%20AB"
  }
 ]
