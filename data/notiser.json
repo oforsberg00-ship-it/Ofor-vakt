@@ -2811,5 +2811,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Safe%20at%20Sea%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=Safe%20at%20Sea%20AB"
+ },
+ {
+  "tid": "2026-12-23 13:01",
+  "bolag": "TagMaster AB",
+  "isin": "SE0015950399",
+  "ticker": "TAGM-B.ST",
+  "belopp": 500000,
+  "snittkurs": 25.0,
+  "personer": 1,
+  "roller": [
+   "Ekonomichef/finanschef/finansdirektör"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 420384007.3751755,
+  "publicerad": "2026-12-23 12:51",
+  "kopdatum": "2026-12-22",
+  "kurs_vid_notis": 29.799999237060547,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=TagMaster%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=TagMaster%20AB"
  }
 ]
