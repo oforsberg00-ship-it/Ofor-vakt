@@ -2790,5 +2790,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=TagMaster%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=TagMaster%20AB"
+ },
+ {
+  "tid": "2026-12-23 12:16",
+  "bolag": "Safe at Sea AB",
+  "isin": "SE0005308632",
+  "ticker": null,
+  "belopp": 247373,
+  "snittkurs": 1.39,
+  "personer": 1,
+  "roller": [
+   "Styrelseledamot"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": null,
+  "publicerad": "2026-12-23 12:14",
+  "kopdatum": "2026-12-22",
+  "kurs_vid_notis": null,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Safe%20at%20Sea%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Safe%20at%20Sea%20AB"
  }
 ]

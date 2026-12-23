@@ -503,5 +503,10 @@
   "ticker": "VISC.ST",
   "borsvarde_sek": 6260395143.246193,
   "tid": 1798023353.0575104
+ },
+ "SE0005308632": {
+  "ticker": null,
+  "borsvarde_sek": null,
+  "tid": 1798024565.290032
  }
 }
