@@ -2874,5 +2874,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Stillfront%20Group%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=Stillfront%20Group%20AB%20%28publ%29"
+ },
+ {
+  "tid": "2026-12-23 16:25",
+  "bolag": "TagMaster AB",
+  "isin": "SE0015950399",
+  "ticker": "TAGM-B.ST",
+  "belopp": 375000,
+  "snittkurs": 25.0,
+  "personer": 1,
+  "roller": [
+   "Verkställande direktör (VD)"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 420384007.3751755,
+  "publicerad": "2026-12-23 16:19",
+  "kopdatum": "2026-12-22",
+  "kurs_vid_notis": 30.799999237060547,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=TagMaster%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=TagMaster%20AB"
  }
 ]
