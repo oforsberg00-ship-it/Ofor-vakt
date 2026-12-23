@@ -488,5 +488,10 @@
   "ticker": "WIHL.ST",
   "borsvarde_sek": 25885345052.20752,
   "tid": 1797958862.028596
+ },
+ "SE0023468954": {
+  "ticker": null,
+  "borsvarde_sek": null,
+  "tid": 1798014674.6485472
  }
 }
