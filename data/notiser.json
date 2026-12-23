@@ -2769,5 +2769,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=SEHED%20Byggm%C3%A4stargruppen%20AB%20%28publ.%29",
   "avanza": "https://www.avanza.se/sok.html?query=SEHED%20Byggm%C3%A4stargruppen%20AB%20%28publ.%29"
+ },
+ {
+  "tid": "2026-12-23 10:15",
+  "bolag": "TagMaster AB",
+  "isin": "SE0015950399",
+  "ticker": "TAGM-B.ST",
+  "belopp": 82500,
+  "snittkurs": 25.0,
+  "personer": 1,
+  "roller": [
+   "Annan ledande befattningshavare"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": 420384007.3751755,
+  "publicerad": "2026-12-23 10:10",
+  "kopdatum": "2026-12-22",
+  "kurs_vid_notis": 28.700000762939453,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=TagMaster%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=TagMaster%20AB"
  }
 ]

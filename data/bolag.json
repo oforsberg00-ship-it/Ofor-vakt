@@ -493,5 +493,10 @@
   "ticker": null,
   "borsvarde_sek": null,
   "tid": 1798014674.6485472
+ },
+ "SE0015950399": {
+  "ticker": "TAGM-B.ST",
+  "borsvarde_sek": 420384007.3751755,
+  "tid": 1798017359.1999502
  }
 }
