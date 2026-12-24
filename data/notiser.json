@@ -2937,5 +2937,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=SinterCast%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=SinterCast%20AB"
+ },
+ {
+  "tid": "2026-12-24 09:05",
+  "bolag": "Arlandastad Group AB (publ)",
+  "isin": "SE0016276851",
+  "ticker": "AGROUP.ST",
+  "belopp": 199768,
+  "snittkurs": 34.5799,
+  "personer": 1,
+  "roller": [
+   "Styrelseledamot"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": 2232922185.7999997,
+  "publicerad": "2026-12-24 09:01",
+  "kopdatum": "2026-12-23",
+  "kurs_vid_notis": 35.3,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Arlandastad%20Group%20AB%20%28publ%29",
+  "avanza": "https://www.avanza.se/sok.html?query=Arlandastad%20Group%20AB%20%28publ%29"
  }
 ]

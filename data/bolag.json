@@ -528,5 +528,10 @@
   "ticker": "SINT.ST",
   "borsvarde_sek": 915500170.0,
   "tid": 1798042905.524545
+ },
+ "SE0016276851": {
+  "ticker": "AGROUP.ST",
+  "borsvarde_sek": 2232922185.7999997,
+  "tid": 1798099539.4077332
  }
 }
