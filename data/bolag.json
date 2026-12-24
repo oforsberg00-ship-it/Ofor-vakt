@@ -533,5 +533,10 @@
   "ticker": "AGROUP.ST",
   "borsvarde_sek": 2232922185.7999997,
   "tid": 1798099539.4077332
+ },
+ "SE0009695927": {
+  "ticker": null,
+  "borsvarde_sek": null,
+  "tid": 1798148741.0868192
  }
 }
