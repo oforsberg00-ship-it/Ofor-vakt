@@ -3000,5 +3000,47 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=AcuCort%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=AcuCort%20AB"
+ },
+ {
+  "tid": "2026-12-26 08:15",
+  "bolag": "Freja eID Group AB",
+  "isin": "SE0015950308",
+  "ticker": "FREJA.ST",
+  "belopp": 341850,
+  "snittkurs": 22.79,
+  "personer": 1,
+  "roller": [
+   "Styrelseordförande"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 697049464.6109638,
+  "publicerad": "2026-12-26 08:15",
+  "kopdatum": "2026-12-23",
+  "kurs_vid_notis": 23.100000381469727,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Freja%20eID%20Group%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Freja%20eID%20Group%20AB"
+ },
+ {
+  "tid": "2026-12-26 08:15",
+  "bolag": "Freja eID Group AB",
+  "isin": "SE0006343950",
+  "ticker": "FREJA.ST",
+  "belopp": 51267,
+  "snittkurs": 23.0,
+  "personer": 1,
+  "roller": [
+   "Styrelseordförande"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 697049464.6109638,
+  "publicerad": "2026-12-26 08:15",
+  "kopdatum": "2026-12-23",
+  "kurs_vid_notis": 23.100000381469727,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Freja%20eID%20Group%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Freja%20eID%20Group%20AB"
  }
 ]

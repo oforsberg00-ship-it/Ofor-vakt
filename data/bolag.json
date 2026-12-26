@@ -538,5 +538,15 @@
   "ticker": null,
   "borsvarde_sek": null,
   "tid": 1798148741.0868192
+ },
+ "SE0015950308": {
+  "ticker": "FREJA.ST",
+  "borsvarde_sek": 697049464.6109638,
+  "tid": 1798269339.1006174
+ },
+ "SE0006343950": {
+  "ticker": "FREJA.ST",
+  "borsvarde_sek": 697049464.6109638,
+  "tid": 1798269339.2648172
  }
 }
