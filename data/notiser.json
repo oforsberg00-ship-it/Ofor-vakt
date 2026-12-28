@@ -3084,5 +3084,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Mendus%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=Mendus%20AB"
+ },
+ {
+  "tid": "2026-12-28 11:46",
+  "bolag": "Mangold AB",
+  "isin": "SE0001449380",
+  "ticker": "MANG.ST",
+  "belopp": 61776,
+  "snittkurs": 1144.0,
+  "personer": 1,
+  "roller": [
+   "Verkställande direktör (VD)"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 546280020.0,
+  "publicerad": "2026-12-28 11:40",
+  "kopdatum": "2026-12-23",
+  "kurs_vid_notis": 1140.0,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Mangold%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Mangold%20AB"
  }
 ]
