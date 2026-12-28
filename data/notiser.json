@@ -3105,5 +3105,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Mangold%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=Mangold%20AB"
+ },
+ {
+  "tid": "2026-12-28 13:36",
+  "bolag": "Mysafety Group AB",
+  "isin": "SE0010769182",
+  "ticker": "SAFETY-B.ST",
+  "belopp": 74800,
+  "snittkurs": 18.7,
+  "personer": 1,
+  "roller": [
+   "Annan medlem i bolagets administrations-, lednings- eller kontrollorgan"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": 428923893.32489014,
+  "publicerad": "2026-12-28 13:30",
+  "kopdatum": "2026-12-28",
+  "kurs_vid_notis": 19.079999923706055,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Mysafety%20Group%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Mysafety%20Group%20AB"
  }
 ]

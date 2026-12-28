@@ -563,5 +563,10 @@
   "ticker": "NYAB.ST",
   "borsvarde_sek": 5693909168.0,
   "tid": 1798457740.4908488
+ },
+ "SE0010769182": {
+  "ticker": "SAFETY-B.ST",
+  "borsvarde_sek": 428923893.32489014,
+  "tid": 1798461374.193804
  }
 }
