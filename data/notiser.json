@@ -3063,5 +3063,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Mendus%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=Mendus%20AB"
+ },
+ {
+  "tid": "2026-12-28 09:05",
+  "bolag": "Mendus AB",
+  "isin": "SE0020541563",
+  "ticker": "IMMU.ST",
+  "belopp": 69374,
+  "snittkurs": 4.2242,
+  "personer": 1,
+  "roller": [
+   "Styrelseledamot"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": 322210700.89241695,
+  "publicerad": "2026-12-28 09:00",
+  "kopdatum": "2026-12-23",
+  "kurs_vid_notis": 5.190000057220459,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Mendus%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Mendus%20AB"
  }
 ]
