@@ -558,5 +558,10 @@
   "ticker": "MANG.ST",
   "borsvarde_sek": 546280020.0,
   "tid": 1798454769.0610719
+ },
+ "SE0022242434": {
+  "ticker": "NYAB.ST",
+  "borsvarde_sek": 5693909168.0,
+  "tid": 1798457740.4908488
  }
 }
