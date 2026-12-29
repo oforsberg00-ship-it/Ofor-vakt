@@ -3168,5 +3168,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=TagMaster%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=TagMaster%20AB"
+ },
+ {
+  "tid": "2026-12-29 11:41",
+  "bolag": "Skolon AB",
+  "isin": "SE0017615784",
+  "ticker": "SKOLON.ST",
+  "belopp": 71225,
+  "snittkurs": 25.9,
+  "personer": 1,
+  "roller": [
+   "Styrelseledamot"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": 626438410.1257324,
+  "publicerad": "2026-12-29 11:35",
+  "kopdatum": "2026-12-28",
+  "kurs_vid_notis": 23.600000381469727,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Skolon%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Skolon%20AB"
  }
 ]
