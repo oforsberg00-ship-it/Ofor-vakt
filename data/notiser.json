@@ -3252,5 +3252,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Nodebis%20Applications%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=Nodebis%20Applications%20AB%20%28publ%29"
+ },
+ {
+  "tid": "2026-12-29 23:05",
+  "bolag": "Stillfront Group AB (publ)",
+  "isin": "SE0015346135",
+  "ticker": "SF.ST",
+  "belopp": 89993,
+  "snittkurs": 6.8582,
+  "personer": 1,
+  "roller": [
+   "Annan medlem i bolagets administrations-, lednings- eller kontrollorgan"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": 3418916081.9490337,
+  "publicerad": "2026-12-29 23:04",
+  "kopdatum": "2026-12-28",
+  "kurs_vid_notis": 6.619999885559082,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Stillfront%20Group%20AB%20%28publ%29",
+  "avanza": "https://www.avanza.se/sok.html?query=Stillfront%20Group%20AB%20%28publ%29"
  }
 ]
