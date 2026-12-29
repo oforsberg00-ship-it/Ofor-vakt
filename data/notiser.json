@@ -3126,5 +3126,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Mysafety%20Group%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=Mysafety%20Group%20AB"
+ },
+ {
+  "tid": "2026-12-29 09:00",
+  "bolag": "Cynca Nordic AB",
+  "isin": "SE0017134125",
+  "ticker": "CYNCA.ST",
+  "belopp": 1159146,
+  "snittkurs": 38.6382,
+  "personer": 1,
+  "roller": [
+   "Styrelseledamot"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": 1469414931.2560272,
+  "publicerad": "2026-12-29 08:57",
+  "kopdatum": "2026-12-28",
+  "kurs_vid_notis": 39.099998474121094,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Cynca%20Nordic%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Cynca%20Nordic%20AB"
  }
 ]
