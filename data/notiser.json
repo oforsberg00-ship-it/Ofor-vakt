@@ -3336,5 +3336,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Greater%20Than%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=Greater%20Than%20AB"
+ },
+ {
+  "tid": "2026-12-30 19:30",
+  "bolag": "Samhällsbyggnadsbolaget I Norden AB (publ)",
+  "isin": "SE0009554454",
+  "ticker": "SBB-B.ST",
+  "belopp": 238000,
+  "snittkurs": 2.38,
+  "personer": 1,
+  "roller": [
+   "Vice VD"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 4632055616.574501,
+  "publicerad": "2026-12-30 19:27",
+  "kopdatum": "2026-12-30",
+  "kurs_vid_notis": 2.372999906539917,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Samh%C3%A4llsbyggnadsbolaget%20I%20Norden%20AB%20%28publ%29",
+  "avanza": "https://www.avanza.se/sok.html?query=Samh%C3%A4llsbyggnadsbolaget%20I%20Norden%20AB%20%28publ%29"
  }
 ]
