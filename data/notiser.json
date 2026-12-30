@@ -3357,5 +3357,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Samh%C3%A4llsbyggnadsbolaget%20I%20Norden%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=Samh%C3%A4llsbyggnadsbolaget%20I%20Norden%20AB%20%28publ%29"
+ },
+ {
+  "tid": "2026-12-30 19:55",
+  "bolag": "Nodebis Applications AB (publ)",
+  "isin": "SE0020846392",
+  "ticker": null,
+  "belopp": 56847,
+  "snittkurs": 24.3771,
+  "personer": 1,
+  "roller": [
+   "Styrelseordförande"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": null,
+  "publicerad": "2026-12-30 19:52",
+  "kopdatum": "2026-12-30",
+  "kurs_vid_notis": null,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Nodebis%20Applications%20AB%20%28publ%29",
+  "avanza": "https://www.avanza.se/sok.html?query=Nodebis%20Applications%20AB%20%28publ%29"
  }
 ]
