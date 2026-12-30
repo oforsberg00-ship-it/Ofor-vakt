@@ -588,5 +588,15 @@
   "ticker": "SCST.ST",
   "borsvarde_sek": 11708452182.6,
   "tid": 1798615242.303664
+ },
+ "SE0004576346": {
+  "ticker": null,
+  "borsvarde_sek": null,
+  "tid": 1798639290.4194255
+ },
+ "SE0005881554": {
+  "ticker": "GREAT.ST",
+  "borsvarde_sek": 96415030.5119915,
+  "tid": 1798639290.7645507
  }
 }

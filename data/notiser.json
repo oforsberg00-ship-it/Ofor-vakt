@@ -3294,5 +3294,47 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Northern%20CapSek%20Ventures%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=Northern%20CapSek%20Ventures%20AB"
+ },
+ {
+  "tid": "2026-12-30 15:01",
+  "bolag": "Gullberg & Jansson AB (publ)",
+  "isin": "SE0004576346",
+  "ticker": null,
+  "belopp": 137072,
+  "snittkurs": 14.8394,
+  "personer": 1,
+  "roller": [
+   "Ekonomichef/finanschef/finansdirektör"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": null,
+  "publicerad": "2026-12-30 14:58",
+  "kopdatum": "2026-12-28",
+  "kurs_vid_notis": null,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Gullberg%20%26%20Jansson%20AB%20%28publ%29",
+  "avanza": "https://www.avanza.se/sok.html?query=Gullberg%20%26%20Jansson%20AB%20%28publ%29"
+ },
+ {
+  "tid": "2026-12-30 15:01",
+  "bolag": "Greater Than AB",
+  "isin": "SE0005881554",
+  "ticker": "GREAT.ST",
+  "belopp": 100000,
+  "snittkurs": 5.0,
+  "personer": 1,
+  "roller": [
+   "Styrelseledamot"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": 96415030.5119915,
+  "publicerad": "2026-12-30 14:54",
+  "kopdatum": "2026-12-30",
+  "kurs_vid_notis": 5.079999923706055,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Greater%20Than%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Greater%20Than%20AB"
  }
 ]
