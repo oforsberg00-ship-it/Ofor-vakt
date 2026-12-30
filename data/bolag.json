@@ -578,5 +578,10 @@
   "ticker": "ALPCOT-B.ST",
   "borsvarde_sek": 273630995.56238997,
   "tid": 1798566637.695178
+ },
+ "SE0024989750": {
+  "ticker": null,
+  "borsvarde_sek": null,
+  "tid": 1798589154.9036372
  }
 }

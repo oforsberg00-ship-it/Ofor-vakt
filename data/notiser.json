@@ -3273,5 +3273,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Stillfront%20Group%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=Stillfront%20Group%20AB%20%28publ%29"
+ },
+ {
+  "tid": "2026-12-30 01:05",
+  "bolag": "Northern CapSek Ventures AB",
+  "isin": "SE0024989750",
+  "ticker": null,
+  "belopp": 100035,
+  "snittkurs": 27.0,
+  "personer": 1,
+  "roller": [
+   "Styrelseledamot"
+  ],
+  "nyckelroll": false,
+  "borsvarde_sek": null,
+  "publicerad": "2026-12-30 01:04",
+  "kopdatum": "2026-12-23",
+  "kurs_vid_notis": null,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Northern%20CapSek%20Ventures%20AB",
+  "avanza": "https://www.avanza.se/sok.html?query=Northern%20CapSek%20Ventures%20AB"
  }
 ]
