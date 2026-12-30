@@ -583,5 +583,10 @@
   "ticker": null,
   "borsvarde_sek": null,
   "tid": 1798589154.9036372
+ },
+ "SE0005999760": {
+  "ticker": "SCST.ST",
+  "borsvarde_sek": 11708452182.6,
+  "tid": 1798615242.303664
  }
 }
