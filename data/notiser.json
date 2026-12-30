@@ -3399,5 +3399,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=OXE%20Marine%20AB",
   "avanza": "https://www.avanza.se/sok.html?query=OXE%20Marine%20AB"
+ },
+ {
+  "tid": "2026-12-30 22:05",
+  "bolag": "Micropos Medical AB (publ)",
+  "isin": "SE0002834507",
+  "ticker": null,
+  "belopp": 85186,
+  "snittkurs": 1.4867,
+  "personer": 1,
+  "roller": [
+   "Verkställande direktör (VD)"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": null,
+  "publicerad": "2026-12-30 22:01",
+  "kopdatum": "2026-12-30",
+  "kurs_vid_notis": null,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Micropos%20Medical%20AB%20%28publ%29",
+  "avanza": "https://www.avanza.se/sok.html?query=Micropos%20Medical%20AB%20%28publ%29"
  }
 ]
