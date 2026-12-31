@@ -3420,5 +3420,26 @@
   "utfall": {},
   "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Micropos%20Medical%20AB%20%28publ%29",
   "avanza": "https://www.avanza.se/sok.html?query=Micropos%20Medical%20AB%20%28publ%29"
+ },
+ {
+  "tid": "2026-12-31 21:05",
+  "bolag": "Fasadgruppen Group AB (publ)",
+  "isin": "SE0015195771",
+  "ticker": "FG.ST",
+  "belopp": 212220,
+  "snittkurs": 15.72,
+  "personer": 1,
+  "roller": [
+   "Verkställande direktör (VD)"
+  ],
+  "nyckelroll": true,
+  "borsvarde_sek": 1373968961.28055,
+  "publicerad": "2026-12-31 21:05",
+  "kopdatum": "2026-12-30",
+  "kurs_vid_notis": 15.739999771118164,
+  "skickad": true,
+  "utfall": {},
+  "fi": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=Fasadgruppen%20Group%20AB%20%28publ%29",
+  "avanza": "https://www.avanza.se/sok.html?query=Fasadgruppen%20Group%20AB%20%28publ%29"
  }
 ]
